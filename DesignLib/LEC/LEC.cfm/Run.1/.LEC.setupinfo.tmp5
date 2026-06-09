@@ -1,0 +1,9 @@
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','NNC_U1/add_64',1,'NeuralNet','add_x_1',13,'compile.vsdc',0,63,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P0/gt_46',1,'NeuralNet','gt_x_14',13,'compile.vsdc',0,67,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P0/gt_46_I2',1,'NeuralNet','gt_x_15',13,'compile.vsdc',0,71,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P0/gt_46_I3',1,'NeuralNet','gt_x_16',13,'compile.vsdc',0,75,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P0/gt_46_I4',1,'NeuralNet','gt_x_17',13,'compile.vsdc',0,79,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P1/gt_46',1,'NeuralNet','gt_x_18',13,'compile.vsdc',0,83,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P1/gt_46_I2',1,'NeuralNet','gt_x_19',13,'compile.vsdc',0,87,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P1/gt_46_I3',1,'NeuralNet','gt_x_20',13,'compile.vsdc',0,91,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P1/gt_46_I4',1,'NeuralNet','gt_x_21',13,'compile.vsdc',0,95,-1,0);

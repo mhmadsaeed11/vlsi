@@ -1,0 +1,27 @@
+simSetSimulator "-vcssv" -exec "./simv" -args " " -uvmDebug on
+debImport "-i" "-simflow" "-dbdir" "./simv.daidir"
+srcTBInvokeSim
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+wvCreateWindow
+srcHBAddObjectToWave -clipboard
+wvDrop -win $_nWave3
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+wvCreateWindow
+wvSetPosition -win $_nWave4 {("G1" 0)}
+wvOpenFile -win $_nWave4 \
+           {/users/diglab2/mohsen_khaled/DesignLib/VER/EX2/inter.fsdb}
+srcHBAddObjectToWave -clipboard
+wvDrop -win $_nWave4
+srcTBRunSim
+srcTBSimReset
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+wvCreateWindow
+wvSetPosition -win $_nWave5 {("G1" 0)}
+wvOpenFile -win $_nWave5 \
+           {/users/diglab2/mohsen_khaled/DesignLib/VER/EX2/inter.fsdb}
+srcHBAddObjectToWave -clipboard
+wvDrop -win $_nWave5
+srcTBRunSim
+debExit

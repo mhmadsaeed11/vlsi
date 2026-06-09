@@ -1,0 +1,473 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Sun Dec 28 11:10:39 2025                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.35-s114_1 (64bit) 10/13/2022 12:11 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.35-s114_1 NR220912-2004/21_15-UB (database version 18.20.592_1) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 10/13/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+set defHierChar /
+set fp_core_to_left 30.000000
+set fp_core_to_right 30.000000
+set init_io_file top.io
+set init_oa_search_lib {}
+set conf_ioOri R0
+set init_verilog top.v
+set init_pwr_net {VDD VDDC VDDO}
+set init_mmmc_file mmmc.view
+set delaycal_input_transition_delay 120ps
+set init_assign_buffer 1
+set init_lef_file {/users/iit/cadence/tsl018b/lef/tsl18_6lm_tech.lef /users/iit/cadence/tsl018b/lef/tsl18cio150_6lm.lef /users/iit/cadence/tsl018b/lef/tsl18fs120.lef}
+set init_top_cell top
+set conf_in_tran_delay 120.0ps
+setImportMode -keepEmptyModule 0 -treatUndefinedCellAsBbox 0
+set init_import_mode { -keepEmptyModule 0 -treatUndefinedCellAsBbox 0}
+set fp_core_height 257.600000
+set fpIsMaxIoHeight 0
+set fp_core_to_top 30.000000
+set fp_core_width 389.700000
+set init_layout_view layout
+set init_gnd_net {VSS VSSC VSSO}
+set conf_row_height 5.600000
+set init_abstract_view abstract
+set fp_core_to_bottom 30.000000
+init_design
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer TOP_M -stacked_via_bottom_layer M1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top TOP_M bottom TOP_M left M5 right M5} -width {top 6 bottom 6 left 6 right 6} -spacing {top 1.8 bottom 1.8 left 1.8 right 1.8} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer TOP_M -stacked_via_bottom_layer M1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top TOP_M bottom TOP_M left M5 right M5} -width {top 6 bottom 6 left 6 right 6} -spacing {top 1.8 bottom 1.8 left 1.8 right 1.8} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer TOP_M -stacked_via_bottom_layer M1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer M5 -direction vertical -width 6 -spacing 1.8 -set_to_set_distance 100 -start_from left -start 330 -stop 1000 -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit TOP_M -padcore_ring_bottom_layer_limit M1 -block_ring_top_layer_limit TOP_M -block_ring_bottom_layer_limit M1 -use_wire_group 0 -snap_wire_center_to_grid None
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer TOP_M -stacked_via_bottom_layer M1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer M5 -direction vertical -width 6 -spacing 1.8 -set_to_set_distance 100 -start_from left -start 330 -stop 1000 -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit TOP_M -padcore_ring_bottom_layer_limit M1 -block_ring_top_layer_limit TOP_M -block_ring_bottom_layer_limit M1 -use_wire_group 0 -snap_wire_center_to_grid None
+setPlaceMode -prerouteAsObs {3 4 5 6}
+setRouteMode -earlyGlobalHonorMsvRouteConstraint false -earlyGlobalRoutePartitionPinGuide true
+setEndCapMode -reset
+setEndCapMode -boundary_tap false
+setNanoRouteMode -quiet -droutePostRouteSpreadWire 1
+setNanoRouteMode -quiet -timingEngine {}
+setUsefulSkewMode -noBoundary false -maxAllowedDelay 1
+setPlaceMode -reset
+setPlaceMode -congEffort auto -timingDriven 1 -clkGateAware 1 -powerDriven 0 -ignoreScan 1 -reorderScan 1 -ignoreSpare 0 -placeIOPins 0 -moduleAwareSpare 0 -maxDensity 0.3 -preserveRouting 1 -rmAffectedRouting 0 -checkRoute 0 -swapEEQ 0
+setPlaceMode -fp false
+place_design
+setPlaceMode -fp false
+place_design
+zoomBox -879.82200 -203.29400 2101.46700 1453.17700
+zoomBox -207.42900 132.90400 1623.45700 1150.18500
+zoomBox 303.45600 381.81900 1259.19200 912.84700
+zoomBox 517.76600 486.71300 1104.70800 812.83100
+zoomBox 679.55300 562.96700 985.94100 733.20300
+zoomBox 747.74900 595.08000 935.91100 699.62700
+zoomBox 799.77600 619.36200 897.99900 673.93700
+zoomBox 831.38100 634.11400 874.96600 658.33100
+zoomBox 835.16200 635.87900 872.21100 656.46400
+zoomBox 808.28800 623.33600 891.79100 669.73200
+zoomBox 747.69400 595.23900 935.89000 699.80500
+zoomBox 611.34100 531.67400 1035.49100 767.34100
+zoomBox 386.90100 427.04400 1199.44000 878.50900
+zoomBox 104.98500 286.35000 1428.07200 1021.48700
+zoomBox 466.33400 531.18400 1156.99600 914.93100
+zoomBox 618.89900 634.06900 1043.05200 869.73800
+zoomBox 710.81900 697.64600 971.30500 842.37800
+zoomBox 771.98400 737.05300 931.95800 825.93800
+selectWire 721.9800 808.5000 881.8600 808.7800 3 I0/WTS/n49
+setLayerPreference M1 -isSelectable 0
+setLayerPreference M1 -isSelectable 1
+setLayerPreference M1 -isSelectable 0
+setLayerPreference M2 -isSelectable 0
+setLayerPreference V3 -isSelectable 0
+setLayerPreference M3 -isSelectable 0
+setLayerPreference V4 -isSelectable 0
+setLayerPreference M4 -isSelectable 0
+setLayerPreference V5 -isSelectable 0
+setLayerPreference M5 -isSelectable 0
+setLayerPreference TOP_V -isSelectable 0
+setLayerPreference TOP_M -isSelectable 0
+setLayerPreference V2 -isSelectable 0
+zoomBox 806.58900 762.27100 890.09700 808.67000
+zoomBox 812.24600 766.33100 883.22800 805.77000
+zoomBox 758.25600 728.98400 946.46600 833.55800
+zoomBox 648.75400 654.13400 1072.93800 889.82000
+zoomBox 573.02300 602.30800 1160.13000 928.51800
+zoomBox 468.13200 530.51400 1280.73900 982.01700
+zoomBox 401.38900 484.89800 1357.39800 1016.07800
+zoomBox 230.49100 368.09600 1553.68700 1103.29300
+zoomBox -9.12700 206.29000 1822.28700 1223.86500
+zoomBox 391.46400 478.11700 1347.47300 1009.29700
+zoomBox 449.41100 523.30200 1262.01900 974.80500
+setLayerPreference M1 -isSelectable 1
+setLayerPreference V2 -isSelectable 1
+setLayerPreference M2 -isSelectable 1
+setLayerPreference V3 -isSelectable 1
+setLayerPreference V4 -isSelectable 1
+setLayerPreference V4 -isSelectable 0
+setLayerPreference V3 -isSelectable 0
+setLayerPreference M2 -isSelectable 0
+setLayerPreference V2 -isSelectable 0
+setLayerPreference M1 -isSelectable 0
+setLayerPreference GC -isSelectable 0
+setLayerPreference GC -isSelectable 1
+setLayerPreference M1 -isSelectable 1
+setLayerPreference V2 -isSelectable 1
+setLayerPreference V2 -isSelectable 0
+setLayerPreference M1 -isSelectable 0
+setLayerPreference V2 -isVisible 0
+setLayerPreference V2 -isVisible 1
+setLayerPreference V2 -isVisible 0
+setLayerPreference V2 -isVisible 1
+setLayerPreference V2 -isVisible 0
+setLayerPreference V2 -isVisible 1
+setLayerPreference V2 -isSelectable 1
+setLayerPreference M2 -isSelectable 1
+setLayerPreference V2 -isVisible 0
+setLayerPreference V2 -isVisible 1
+setLayerPreference V2 -isVisible 0
+setLayerPreference M2 -isVisible 0
+setLayerPreference V3 -isVisible 0
+setLayerPreference M3 -isVisible 0
+setLayerPreference V4 -isVisible 0
+setLayerPreference M4 -isVisible 0
+setLayerPreference V5 -isVisible 0
+setLayerPreference M5 -isVisible 0
+setLayerPreference TOP_V -isVisible 0
+setLayerPreference TOP_M -isVisible 0
+zoomBox 387.75600 490.44700 1343.76600 1021.62800
+zoomBox 314.81400 451.89700 1439.53300 1076.81600
+zoomBox 228.88100 406.54400 1552.08000 1141.74300
+zoomBox 503.85400 552.20700 1194.57500 935.98700
+zoomBox 592.13900 647.61700 952.70000 847.95300
+setLayerPreference M1 -isVisible 0
+zoomBox 634.49600 679.31200 895.00100 824.05400
+zoomBox 651.10800 690.99000 872.53800 814.02100
+zoomBox 696.35800 721.02900 811.94800 785.25300
+zoomBox 703.77000 725.92900 802.02200 780.52000
+zoomBox 703.77000 720.47000 802.02200 775.06100
+zoomBox 703.77000 709.55200 802.02200 764.14300
+zoomBox 703.77000 704.09300 802.02200 758.68400
+zoomBox 703.77000 709.55200 802.02200 764.14300
+zoomBox 703.77000 682.25700 802.02200 736.84800
+zoomBox 703.77000 665.88000 802.02200 720.47100
+zoomBox 703.77000 649.50300 802.02200 704.09400
+zoomBox 703.77000 627.66700 802.02200 682.25800
+zoomBox 703.77000 611.29000 802.02200 665.88100
+zoomBox 703.77000 600.37200 802.02200 654.96300
+zoomBox 703.77000 578.53600 802.02200 633.12700
+zoomBox 703.77000 556.70000 802.02200 611.29100
+zoomBox 703.77000 534.86400 802.02200 589.45500
+zoomBox 703.77000 518.48700 802.02200 573.07800
+zoomBox 703.77000 496.65100 802.02200 551.24200
+zoomBox 703.77000 474.81500 802.02200 529.40600
+setLayerPreference M1 -isVisible 1
+setLayerPreference V2 -isVisible 1
+setLayerPreference M1 -isSelectable 1
+setLayerPreference M2 -isVisible 1
+setLayerPreference V3 -isVisible 1
+setLayerPreference M3 -isVisible 1
+setLayerPreference V4 -isVisible 1
+setLayerPreference V3 -isSelectable 1
+setLayerPreference M3 -isSelectable 1
+setLayerPreference V4 -isSelectable 1
+setLayerPreference M4 -isVisible 1
+setLayerPreference V5 -isVisible 1
+setLayerPreference M5 -isVisible 1
+setLayerPreference TOP_V -isVisible 1
+setLayerPreference TOP_M -isVisible 1
+setLayerPreference M4 -isSelectable 1
+setLayerPreference V5 -isSelectable 1
+setLayerPreference M5 -isSelectable 1
+setLayerPreference TOP_V -isSelectable 1
+setLayerPreference TOP_M -isSelectable 1
+zoomBox 703.77000 469.35600 802.02200 523.94700
+zoomBox 703.77000 463.89700 802.02200 518.48800
+zoomBox 703.77000 458.43800 802.02200 513.02900
+zoomBox 703.77000 452.97900 802.02200 507.57000
+zoomBox 703.77000 431.14300 802.02200 485.73400
+zoomBox 703.77000 409.30700 802.02200 463.89800
+zoomBox 703.77000 387.47100 802.02200 442.06200
+zoomBox 703.77000 371.09400 802.02200 425.68500
+zoomBox 703.77000 343.79900 802.02200 398.39000
+zoomBox 703.77000 321.96300 802.02200 376.55400
+zoomBox 703.77000 300.12700 802.02200 354.71800
+zoomBox 703.77000 283.75000 802.02200 338.34100
+zoomBox 695.18900 273.52600 810.78000 337.75100
+zoomBox 659.15800 253.56600 847.37900 358.14600
+zoomBox 623.24900 233.69900 883.76600 378.44800
+zoomBox 504.57300 168.04600 1003.64300 445.34000
+zoomBox 348.44100 81.87100 1161.09400 533.39900
+zoomBox -22.06100 -122.48000 1534.72900 742.50700
+zoomBox -730.96800 -512.50900 2251.35200 1144.53500
+zoomBox -318.91400 -285.58000 1835.81400 911.63500
+zoomBox -157.99000 -196.95500 1673.52900 820.67800
+zoomBox -21.20400 -121.62400 1535.58700 743.36400
+zoomBox -21.20400 -208.12300 1535.58700 656.86500
+zoomBox -21.20400 -381.12100 1535.58700 483.86700
+zoomBox 138.31300 -309.64700 1461.58600 425.59300
+zoomBox 396.26100 -192.12800 1352.32600 339.08300
+zoomBox 499.05400 -145.30200 1311.70900 306.22700
+zoomBox 499.05400 -235.60800 1311.70900 215.92100
+zoomBox 499.05400 -280.76100 1311.70900 170.76800
+gui_select -rect {1157.77900 31.49800 1157.77900 -59.39500}
+deselectAll
+zoomBox 499.05400 -461.37300 1311.70900 -9.84400
+zoomBox 499.05400 -551.67900 1311.70900 -100.15000
+zoomBox 797.93400 -507.80100 1222.14700 -272.09900
+zoomBox 797.93400 -413.52100 1222.14700 -177.81900
+zoomBox 797.93400 -319.24100 1222.14700 -83.53900
+zoomBox 797.93400 -437.09100 1222.14700 -201.38900
+zoomBox 797.93400 -507.80100 1222.14700 -272.09900
+gui_select -rect {798.44400 -404.23500 842.57500 -405.76600}
+gui_select -rect {859.15500 -405.00000 882.11300 -404.49000}
+zoomBox 797.93400 -649.22100 1222.14700 -413.51900
+zoomBox 797.93400 -767.07100 1222.14700 -531.36900
+zoomBox 572.50700 -940.73200 1528.57700 -409.51800
+zoomBox 797.65900 -766.11200 1221.87300 -530.40900
+zoomBox 897.11300 -689.93000 1085.34000 -585.34700
+zoomBox 932.62900 -651.69900 1030.88600 -597.10500
+zoomBox 868.38300 -720.68800 1128.91400 -575.93100
+zoomBox 739.63800 -858.01800 1326.81100 -531.77200
+zoomBox 450.06600 -1166.62600 1773.40800 -431.34800
+gui_select -next -point {971.286 -615.168}
+gui_select -next -point {971.286 -623.125}
+gui_select -next -point {973.158 -645.874}
+gui_select -next -point {978.948 -885.271}
+zoomBox -206.51100 -1803.50900 2775.96800 -146.37700
+gui_select -next -point {955.634 -1251.132}
+gui_select -next -point {141.415 -1654.654}
+gui_select -rect {424.77700 -442.29300 399.66900 -417.18500}
+gui_select -rect {189.83800 -228.87500 645.37000 -605.49600}
+uiSetTool select
+zoomBox -206.51100 -2466.36100 2775.96800 -809.22900
+zoomBox -206.51100 -3294.92600 2775.96800 -1637.79400
+zoomBox 991.35500 -2739.11800 2548.22900 -1874.08400
+setDrawView ameba
+setDrawView place
+zoomBox 1260.29600 -2429.88200 2072.99500 -1978.32800
+zoomBox 1367.31000 -2319.96500 1866.41000 -2042.65400
+zoomBox 1435.55600 -2291.52100 1796.15700 -2091.16300
+zoomBox 1462.26000 -2280.39700 1768.77000 -2110.09300
+zoomBox 1326.08600 -2333.75100 1913.26600 -2007.50100
+zoomBox 1337.78200 -2326.01200 1762.02200 -2090.29500
+zoomBox 1478.46500 -2291.94000 1699.92200 -2168.89400
+zoomBox 1497.51200 -2263.87500 1595.77500 -2209.27800
+zoomBox 1505.04500 -2250.97400 1556.34100 -2222.47300
+zoomBox 1509.44800 -2241.34300 1536.22500 -2226.46500
+zoomBox 1511.31800 -2235.71200 1525.29700 -2227.94500
+uiSetTool stretchWire
+fit
+zoomBox -551.35800 254.83400 1279.52800 1272.11500
+fit
+uiSetTool stretchWire
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_preCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_preCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_preCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_preCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -hold -pathReports -slackReports -numPaths 50 -prefix top_preCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+optDesign -preCTS
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_preCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -hold -pathReports -slackReports -numPaths 50 -prefix top_preCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+create_ccopt_clock_tree -name top -source I39/CIN
+set_ccopt_property target_max_trans 250ps
+set_ccopt_property target_skew 0.3
+setOptMode -effort high -powerEffort none -leakageToDynamicRatio 0.1 -yieldEffort none -reclaimArea true -simplifyNetlist true -setupTargetSlack 0 -holdTargetSlack 0 -maxDensity 0.80 -drcMargin 0 -usefulSkew false
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+create_route_type -name RT_trunk_leaf -top_preferred_layer M4 -bottom_preferred_layer M3 -preferred_routing_layer_effort high
+set_ccopt_property route_type RT_trunk_leaf -net_type leaf
+set_ccopt_property route_type RT_trunk_leaf -net_type trunk
+ccopt_design -cts
+getCTSMode -engine -quiet
+ctd_win -side none -id ctd_window
+selectInst I0/CTS_ccl_a_buf_00014
+zoomSelected
+deselectInst I0/CTS_ccl_a_buf_00014
+selectInst I0/CTS_ccl_a_buf_00014
+zoomSelected
+deselectInst I0/CTS_ccl_a_buf_00014
+selectInst I0/CTS_ccl_a_buf_00003
+zoomSelected
+deselectInst I0/CTS_ccl_a_buf_00003
+selectInst I0/CTS_ccl_a_buf_00003
+zoomSelected
+deselectInst I0/CTS_ccl_a_buf_00003
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+getCTSMode -engine -quiet
+getCTSMode -engine -quiet
+ctd_win -side none -id ctd_window
+ctd_win -side none -id ctd_window
+ctd_win -side none -id ctd_window
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+optDesign -postCTS
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix top_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -hold -pathReports -slackReports -numPaths 50 -prefix top_preCTS -outDir timingReports
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin corePin floatingStripe } -layerChangeRange { M1(1) TOP_M(6) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { M1(1) TOP_M(6) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { M1(1) TOP_M(6) }
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin corePin floatingStripe } -layerChangeRange { M1(1) TOP_M(6) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { M1(1) TOP_M(6) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { M1(1) TOP_M(6) }
+zoomBox 555.52200 570.08000 585.75800 586.88000
+zoomBox 555.52200 565.04000 585.75800 581.84000
+zoomBox 544.41300 558.81000 593.64900 586.16700
+zoomBox 544.41200 550.60200 593.64900 577.95900
+zoomBox 544.41200 545.13000 593.64900 572.48700
+zoomBox 544.41200 534.18600 593.64900 561.54300
+zoomBox 544.41200 523.24200 593.64900 550.59900
+zoomBox 544.41200 512.29800 593.64900 539.65500
+zoomBox 544.41200 501.35400 593.64900 528.71100
+zoomBox 544.41200 490.41000 593.64900 517.76700
+zoomBox 544.41200 482.20200 593.64900 509.55900
+zoomBox 544.41200 471.25800 593.64900 498.61500
+zoomBox 544.41200 460.31400 593.64900 487.67100
+zoomBox 544.41200 449.37000 593.64900 476.72700
+zoomBox 544.41200 438.42600 593.64900 465.78300
+zoomBox 544.41200 427.48200 593.64900 454.83900
+zoomBox 544.41200 416.53800 593.64900 443.89500
+zoomBox 544.41200 405.59400 593.64900 432.95100
+zoomBox 544.41200 394.65000 593.64900 422.00700
+zoomBox 544.41200 386.44200 593.64900 413.79900
+zoomBox 544.41200 375.49800 593.64900 402.85500
+zoomBox 544.41200 364.55400 593.64900 391.91100
+zoomBox 544.41200 353.61000 593.64900 380.96700
+zoomBox 529.54700 341.77700 609.72200 386.32400
+zoomBox 494.19500 320.43800 647.78400 405.77500
+zoomBox 426.45400 279.57400 720.68300 443.05400
+zoomBox 296.65400 201.74700 860.30300 514.92300
+zoomBox 47.74400 52.77400 1127.52300 652.72300
+zoomBox -280.15400 -143.57700 1478.08700 833.34100
+zoomBox -606.64200 -339.71400 1826.91000 1012.42200
+zoomBox -1687.74100 -988.51900 2974.18300 1601.75000
+zoomBox -1321.06600 -763.55300 2641.56900 1438.17600
+zoomBox -736.89500 -409.79400 2126.11100 1180.95600
+zoomBox -1422.90000 -879.21700 2539.73900 1322.51400
+zoomBox -1422.90000 -659.04400 2539.73900 1542.68700
+zoomBox -1422.90000 -438.87100 2539.73900 1762.86000
+zoomBox -1102.64800 -260.87400 2265.59500 1610.59700
+zoomBox -830.43400 -109.57700 2032.57300 1481.17400
+zoomBox -599.05200 19.02600 1834.50400 1371.16400
+zoomBox -599.05200 -116.18800 1834.50400 1235.95000
+zoomBox -288.45600 -51.43500 1780.06800 1097.88300
+zoomBox -288.45600 -166.36700 1780.06800 982.95100
+zoomBox -288.45600 -281.29900 1780.06800 868.01900
+zoomBox 119.03800 -91.23200 1389.37200 614.59400
+zoomBox -128.58600 -206.67000 1629.66100 770.25100
+zoomBox -286.24400 -279.80900 1782.28200 869.51000
+zoomBox -471.72400 -365.85400 1961.83600 986.28600
+zoomBox -471.72400 -230.64000 1961.83600 1121.50000
+zoomBox -471.72400 -95.42600 1961.83600 1256.71400
+zoomBox -471.72400 39.78800 1961.83600 1391.92800
+setNanoRouteMode -quiet -routeTopRoutingLayer 6
+setNanoRouteMode -quiet -routeBottomRoutingLayer 1
+setNanoRouteMode -quiet -drouteEndIteration 1
+setNanoRouteMode -quiet -routeWithTimingDriven false
+setNanoRouteMode -quiet -routeWithSiDriven false
+routeDesign -globalDetail
+setNanoRouteMode -quiet -routeWithTimingDriven false
+setNanoRouteMode -quiet -routeWithSiDriven false
+routeDesign -globalDetail
+zoomBox -905.62800 -153.55800 2462.62200 1717.91700
+zoomBox -905.62800 407.88600 2462.62200 2279.36100
+zoomBox -905.62800 595.03400 2462.62200 2466.50900
+zoomBox -2005.39200 179.87300 3479.24100 3227.25800
+zoomBox -3413.40300 -194.97300 4177.78500 4022.86100
+zoomBox -3413.40300 648.59300 4177.78500 4866.42700
+zoomBox -3413.40300 1070.37600 4177.78500 5288.21000
+zoomBox -3413.40300 -194.97300 4177.78500 4022.86100
+zoomBox -3413.40300 -1460.32200 4177.78500 2757.51200
+zoomBox -1493.30900 -539.12900 2469.33900 1662.60700
+zoomBox -489.75000 -54.28300 1578.77900 1095.03800
+zoomBox 34.89600 198.99700 1114.68200 798.95000
+zoomBox 309.89800 331.58000 873.55400 644.76000
+zoomBox 431.00700 390.82700 777.16300 583.15900
+zoomBox 532.85700 433.41000 713.55400 533.80900
+zoomBox 591.32100 458.06000 685.64800 510.47000
+selectWire 280.0000 475.2600 999.6000 476.7400 1 VSS
+zoomBox 562.65800 434.58400 743.35900 534.98600
+zoomBox 525.49600 403.84000 819.74000 567.32900
+zoomBox 525.49500 338.44400 819.74000 501.93300
+zoomBox 465.08300 288.56900 944.21200 554.78400
+zoomBox 321.56300 170.85400 1239.42600 680.83900
+zoomBox 132.21000 15.04300 1626.79900 845.47000
+zoomBox -175.71100 -238.10200 2257.97800 1114.11000
+zoomBox -298.12300 -354.31600 2565.04100 1236.52200
+zoomBox -298.12300 -36.14800 2565.04100 1554.69000
+zoomBox -510.80200 -188.06100 2857.62600 1683.51300
+zoomBox -394.74000 -54.68100 2468.42400 1536.15700
+zoomBox -296.34600 58.43300 2137.34400 1410.64600
+zoomBox -480.22300 -34.28000 2382.94300 1556.55900
+zoomBox -480.22300 -193.36400 2382.94300 1397.47500

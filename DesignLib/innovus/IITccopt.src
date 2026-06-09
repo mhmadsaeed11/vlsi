@@ -1,0 +1,13 @@
+setOptMode -effort high -powerEffort none  -leakageToDynamicRatio 0.1 -yieldEffort none -reclaimArea true -simplifyNetlist true -setupTargetSlack 0 -holdTargetSlack 0 -maxDensity 0.80 -drcMargin 0 -usefulSkew false
+
+# enable max capacitance , transition and fanout fixing during timing optimization
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+
+create_route_type -name RT_trunk_leaf -top_preferred_layer M4 -bottom_preferred_layer M3 -preferred_routing_layer_effort high
+set_ccopt_property route_type RT_trunk_leaf  -net_type leaf
+set_ccopt_property route_type RT_trunk_leaf  -net_type trunk
+set_ccopt_mode -integration native
+ccopt_design -cts
+
+
+

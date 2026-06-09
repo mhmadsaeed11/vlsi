@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: NeuralNetCont</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_NeuralNetCont'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_NeuralNetCont')">NeuralNetCont</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td class="s8 cl rt"> 80.95</td>
+<td class="s10 cl rt"><a href="mod6.html#Line" >100.00</a></td>
+<td class="s9 cl rt"><a href="mod6.html#Cond" > 92.86</a></td>
+<td class="s5 cl rt"><a href="mod6.html#FSM" > 50.00</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/users/diglab2/mohsen_khaled/DesignLib/VER/EX4/./NeuralNetCont.sv')">/users/diglab2/mohsen_khaled/DesignLib/VER/EX4/./NeuralNetCont.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod6.html#inst_tag_7"  onclick="showContent('inst_tag_7')">NeuralNet_tb_top.dut.NNC_U1</a></td>
+<td class="s8 cl rt"> 80.95</td>
+<td class="s10 cl rt"><a href="mod6.html#Line" >100.00</a></td>
+<td class="s9 cl rt"><a href="mod6.html#Cond" > 92.86</a></td>
+<td class="s5 cl rt"><a href="mod6.html#FSM" > 50.00</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_NeuralNetCont'>
+<hr>
+<a name="inst_tag_7"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_7" >NeuralNet_tb_top.dut.NNC_U1</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td class="s8 cl rt"> 80.95</td>
+<td class="s10 cl rt"><a href="mod6.html#Line" >100.00</a></td>
+<td class="s9 cl rt"><a href="mod6.html#Cond" > 92.86</a></td>
+<td class="s5 cl rt"><a href="mod6.html#FSM" > 50.00</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td class="s8 cl rt"> 80.95</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s9 cl rt"> 92.86</td>
+<td class="s5 cl rt"> 50.00</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod7.html#inst_tag_8" >dut</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td colspan=5>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_NeuralNetCont'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod6.html" >NeuralNetCont</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">TOTAL</td><td></td><td>27</td><td>27</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>13</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>31</td><td>19</td><td>19</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+12                      begin    
+13         1/1          	if (rst == 1) begin 
+14         1/1          		CUR_ST &lt;= IdleST;    
+15         1/1          		CNT_OUT &lt;= 3'b000;    
+16         1/1                  RotateWeights  &lt;= 1'b0;
+17                      	end
+18                      	else begin        
+19         1/1          		CUR_ST &lt;= NEXT_ST;   
+20         1/1          		CNT_OUT &lt;= CNT_IN;    
+21         1/1                  if (CNT_OUT == 3'b100)
+22         1/1                     RotateWeights  &lt;= 1'b1;
+                        MISSING_ELSE
+23                      	end  
+24                      end  
+25                      
+26                      //check latches
+27                      
+28                      always_comb   
+29                      begin     
+30                      //default values
+31         1/1              En  = 1'b0;
+32         1/1              LoadWeights  = 1'b0;
+33         1/1              CNT_IN = 3'b000;
+34         1/1              NEXT_ST = IdleST;
+35                      
+36                      
+37         1/1              case(CUR_ST)       	
+38                      	 IdleST:             
+39                      	 begin              
+40         1/1                  if (Learn == 1'b1)
+41                                 begin
+42         1/1                       NEXT_ST = LearnST;
+43         1/1                       LoadWeights  = 1'b1;
+44                                 end
+                        MISSING_ELSE
+45                      	 end     
+46                      
+47                      	 LearnST:          
+48                      	 begin
+49         1/1                   LoadWeights  = 1'b1;
+50         1/1                   NEXT_ST = LearnST;
+51         1/1                   if (Learn == 1'b1)
+52         1/1                      NEXT_ST = LearnST;
+53                               else
+54         1/1                      if (Classify == 1'b1)
+55                                  begin
+56         1/1                         NEXT_ST = ClassifyST;
+57         1/1                         LoadWeights  = 1'b0;
+58                                  end
+                   <font color = "red">==>  MISSING_ELSE</font>
+59                      	 end
+60                      
+61                      	 ClassifyST:
+62                      	 begin
+63         1/1                    NEXT_ST = ClassifyST;
+64         1/1                    CNT_IN = CNT_OUT + 3'b001;
+65         1/1                    if (CNT_OUT[1:0] == 2'b00)
+66         1/1                       En  = 1'b1;
+                        MISSING_ELSE
+67                      	 end
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod6.html" >NeuralNetCont</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">Conditions</td><td>14</td><td>13</td><td>92.86</td></tr>
+<tr class="s9"><td class="lf">Logical</td><td>12</td><td>11</td><td>91.67</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="s10"><td class="lf">Event</td><td>2</td><td>2</td><td>100.00</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       13
+ EXPRESSION (rst == 1'b1)
+            ------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       21
+ EXPRESSION (CNT_OUT == 3'b100)
+            ---------1---------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       40
+ EXPRESSION (Learn == 1'b1)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       51
+ EXPRESSION (Learn == 1'b1)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       54
+ EXPRESSION (Classify == 1'b1)
+            ---------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       65
+ EXPRESSION (CNT_OUT[1:0] == 2'b0)
+            -----------1----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       11
+ EXPRESSION (posedge clk or posedge rst)
+             -----1-----    -----2-----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>1</td><td>-</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>-</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="FSM"></a>
+FSM Coverage for Module : <a href="mod6.html" >NeuralNetCont</a><br clear=all>
+<table align=left class="noborder">
+<caption><b>Summary for FSM :: CUR_ST</b></caption>
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th><th nowrap width=200></th></tr><tr class="wht">
+<td>States</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+<td>(Not included in score)</td>
+</tr><tr class="s5">
+<td>Transitions</td>
+<td class="rt">4</td>
+<td class="rt">2</td>
+<td class="rt">50.00 </td>
+<td></td>
+</tr><tr class="wht">
+<td>Sequences</td>
+<td class="rt">0</td>
+<td class="rt">0</td>
+<td></td>
+<td></td>
+</tr></table><br clear=all>
+<b>State, Transition and Sequence Details for FSM :: CUR_ST</b><hr>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">states</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>ClassifyST</td>
+<td class="rt">56</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>IdleST</td>
+<td class="rt">14</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>LearnST</td>
+<td class="rt">42</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">transitions</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uRed">
+<td nowrap>ClassifyST->IdleST</td>
+<td class="rt">14</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>IdleST->LearnST</td>
+<td class="rt">42</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>LearnST->ClassifyST</td>
+<td class="rt">56</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>LearnST->IdleST</td>
+<td class="rt">14</td>
+<td>Not&nbsp;Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_7">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+  </ul>
+  <ul name="tag_NeuralNetCont">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

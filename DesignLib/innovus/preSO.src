@@ -1,0 +1,1 @@
+setExtractRCMode -engine postRoute -effortLevel signoff -lefTechFileMap /tools/kits/tower/PDK_TS18SL/iit/lefMapFile.dat

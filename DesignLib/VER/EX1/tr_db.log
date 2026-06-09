@@ -1,0 +1,11 @@
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:1077}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:1077}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}
+  CREATE_STREAM @0 {NAME:ml_seq T:Transactions SCOPE:uvm_test_top.ml_env.ml_agent.ml_seqr STREAM:793}

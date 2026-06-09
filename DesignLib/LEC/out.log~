@@ -1,0 +1,177 @@
+                          CONFORMAL (R)
+                   Version 22.10-s200 (16-Jun-2022) (64 bit executable)
+   Copyright (c) Cadence Design Systems, Inc., 1997-2022. All Rights Reserved
+
+
+This program is proprietary and confidential information belonging to
+Cadence Design Systems, Inc., and may be used and disclosed only as authorized
+in a license agreement controlling such use and disclosure.
+
+// Warning: This version is 1290 days old. You can download the latest version from http://downloads.cadence.com.
+
+CPU time     : 12.02   seconds
+Elapse time  : 253     seconds
+Memory usage : 189.23  M bytes
+// Command: set compare effort low
+// Command: read library -Both -Replace  -sensitive  -Statetable  -Liberty /tools/kits/tower/PDK_TS18SL/FS120_STD_Cells_0_18um_2005_12/DW_TOWER_tsl18fs120/2005.12/synopsys/2004.12/models/tsl18fs120_typ.lib 
+// Parsing file /tools/kits/tower/PDK_TS18SL/FS120_STD_Cells_0_18um_2005_12/DW_TOWER_tsl18fs120/2005.12/synopsys/2004.12/models/tsl18fs120_typ.lib ...
+// Warning: (RTL9.17) Cell doesn't have any output pins or all output pins are undriven (blackboxed) (occurrence:2)
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:73)
+// Note: (UDP3) Merged redundant user-defined DFF/DLAT primitive(s) (occurrence:3)
+// Note: Read Liberty library successfully
+CPU time     : 12.32   seconds
+Elapse time  : 254     seconds
+Memory usage : 192.98  M bytes
+// Command: read design  ./RTL_LEC/CNeuron.sv ./RTL_LEC/FCNeuron.sv ./RTL_LEC/NeuralNetCont.sv ./RTL_LEC/Pooling.sv ./RTL_LEC/Weights.sv  ./RTL_LEC/NeuralNet.sv  -SYS -Golden -continuousassignment Bidirectional   -nokeep_unreach -norangeconstraint -NOE
+// Parsing file ./RTL_LEC/CNeuron.sv ...
+// Parsing file ./RTL_LEC/FCNeuron.sv ...
+// Parsing file ./RTL_LEC/NeuralNetCont.sv ...
+// Parsing file ./RTL_LEC/Pooling.sv ...
+// Parsing file ./RTL_LEC/Weights.sv ...
+// Parsing file ./RTL_LEC/NeuralNet.sv ...
+// Command: elaborate design
+// Golden root module is set to 'NeuralNet'
+// Warning: (RTL1.5b) Potential loss of RHS msb or carry-out bit (occurrence:10)
+// Note: (RTL5.6) Case statement with no default (occurrence:1)
+// Warning: (RTL6.4a) Enum value might need constraint (occurrence:2)
+// Note: (RTL8.1) Multiple multipliers/dividers are in module/entity (occurrence:2)
+// Command: read design  ./NeuralNet_syn_lec.v -Verilog -Revised -sensitive -continuousassignment Bidirectional   -nokeep_unreach   -nosupply
+// Parsing file ./NeuralNet_syn_lec.v ...
+// Revised root module is set to 'NeuralNet'
+// Note: Read VERILOG design successfully
+// Command: read setup information compile.vsdc -type vsdc
+// Warning: Project was not set up. Create project 'LEC' ...
+// Current project name is set to: LEC
+// Project directory contains 0 Conformal runs with the size of 0.01 MBytes.
+//    There are 1 LEC runs with the size of 0.01 MBytes.
+// Directory Run.1 is created for current LEC run.
+// Profiling started.
+// Program monitor activated
+// Started multithreaded log file.
+// Verification summary report is set to /users/diglab2/mohsen_khaled/DesignLib/LEC/LEC.cfm/reports/summary.1.htm
+// Processing file compile.vsdc ...
+// 5 uniquification information are recorded
+// 9 name changes information are recorded
+CPU time     : 12.57   seconds
+Elapse time  : 257     seconds
+Memory usage : 194.55  M bytes
+// Command: uniquify -all
+Uniquified 1 instance(s) referring to module 'Pooling' in Golden
+Uniquified 1 module(s)
+// Command: write hier_compare dofile hier.do -replace -prepend_string "analyze datapath -module -threads 4 ; analyze datapath -wordlevel -verbose" -usage
+// Warning: Module 'NeuralNetCont' exists in Golden only. Skip it for hierarchical comparison
+// Warning: Module 'Weights' exists in Golden only. Skip it for hierarchical comparison
+// Warning: Module 'VDW_mult_nbw_u8_u8_16' exists in Golden only. Skip it for hierarchical comparison
+// Warning: Module 'CNeuron' exists in Golden only. Skip it for hierarchical comparison
+// Warning: Module 'Pooling' exists in Golden only. Skip it for hierarchical comparison
+// Warning: Module 'Pooling_0' exists in Golden only. Skip it for hierarchical comparison
+// Warning: Module 'FCNeuron' exists in Golden only. Skip it for hierarchical comparison
+// Warning: Module 'SNPS_CLOCK_GATE_HIGH_Weights_0' exists in Revised only. Skip it for hierarchical comparison
+// Warning: Module 'SNPS_CLOCK_GATE_HIGH_Weights_1' exists in Revised only. Skip it for hierarchical comparison
+// Warning: Module 'SNPS_CLOCK_GATE_HIGH_CNeuron' exists in Revised only. Skip it for hierarchical comparison
+// Warning: Module 'SNPS_CLOCK_GATE_HIGH_Pooling_1' exists in Revised only. Skip it for hierarchical comparison
+// Warning: Module 'SNPS_CLOCK_GATE_HIGH_Pooling_0' exists in Revised only. Skip it for hierarchical comparison
+// Note: Writing hierarchical compare dofile ...
+1 modules are output for hierarchical compare
+// Command: set compare effort low
+// Command: run hier_compare hier.do
+// Running Module NeuralNet and NeuralNet
+// Command: set root module NeuralNet -Golden
+// Warning: Golden root module is already at 'NeuralNet'
+// Command: set root module NeuralNet -Revised
+// Warning: Revised root module is already at 'NeuralNet'
+// Command: set module property -instance / -Golden
+// Command: set module property -instance / -Revised
+// Command: report black box -NOHidden
+// Command: set system mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 483
+// Revised key points = 488
+// Mapping key points ...
+// Warning: Revised has 5 unmapped key points
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            36     8      439       483     
+--------------------------------------------------------------------------------
+Revised           36     8      439       483     
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Not-mapped        5         5       
+================================================================================
+// Warning: Key point mapping is incomplete
+// Command: analyze datapath -module -threads 4 ; analyze datapath -wordlevel -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// Note: Multiplier signedness analysis succeeded : FCN/mult_12_8 
+// Note: Multiplier signedness analysis succeeded : FCN/mult_12_7 
+// Note: Multiplier signedness analysis succeeded : FCN/mult_12_6 
+// Note: Multiplier signedness analysis succeeded : FCN/mult_12_5 
+// Note: Multiplier signedness analysis succeeded : FCN/mult_12_4 
+// Note: Multiplier signedness analysis succeeded : FCN/mult_12_3 
+// Note: Multiplier signedness analysis succeeded : FCN/mult_12_2 
+// Note: Multiplier signedness analysis succeeded : FCN/mult_12 
+// Note: add_30_3(clustered): quality evaluated 81% success 
+// Note: add_22_3(clustered): quality evaluated 86% success 
+// Note: add_12_7(clustered): quality evaluated 83% success 
+CPU time     : 23.16   seconds
+Elapse time  : 268     seconds
+Memory usage : 209.46  M bytes
+// Command: add compared points -all
+// Warning: Revised has 5 unmapped key points which will not be compared
+// 447 compared points added to compare list
+// Command: compare -noneq_stop 1   
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           8      49        57      
+--------------------------------------------------------------------------------
+Non-equivalent       0      1         1       
+--------------------------------------------------------------------------------
+Not-compared         0      389       389     
+================================================================================
+// Command: add compared points -all
+// Warning: Revised has 5 unmapped key points which will not be compared
+// 447 compared points added to compare list
+// Command: compare  
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           8      79        87      
+--------------------------------------------------------------------------------
+Non-equivalent       0      360       360     
+================================================================================
+// Command: save hier_compare result
+// Command: set system mode setup
+// Command: usage
+CPU time     : 23.35   seconds
+Memory usage : 209.48  M bytes
+Processed 1 out of 1 module pairs	EQ: 0	NEQ: 1	ABORT: 0
+
+--------------------------------------------------------------------------------
+Status          Golden                            Revised                         
+--------------------------------------------------------------------------------
+Non-equivalent: NeuralNet                         NeuralNet                       
+Total Non-equivalent modules   = 1
+
+================================================================================
+Module Comparison Results
+--------------------------------------------------------------------------------
+Non-equivalent                 1
+--------------------------------------------------------------------------------
+Total                          1
+--------------------------------------------------------------------------------
+Hierarchical compare : Non-equivalent 
+================================================================================
+// Command: set log file

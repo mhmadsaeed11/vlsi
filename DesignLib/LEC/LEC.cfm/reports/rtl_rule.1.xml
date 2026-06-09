@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="rtl_rule.xsl"?>
+<Reports rules_htm="file:///eda/cadence/2022-23/RHELx86/CONFRML_22.10.200/doc/ConformalHDL_Ref/HDL_Rules.html">
+<Design type="Golden">
+<Category title="Design Intent Mismatch">
+<Rule name="RTL1.5b" severity="Warning" desc="Potential loss of RHS msb or carry-out bit">
+<Occurrence>
+<module>CNeuron</module>
+<object>sum0 LHS:8 RHS:16</object>
+<location>on line 20 in file './RTL_LEC/CNeuron.sv'</location>
+<file>./RTL_LEC/CNeuron.sv</file>
+<line>20</line>
+<column>13</column>
+</Occurrence>
+<Occurrence>
+<module>CNeuron</module>
+<object>sum0 LHS:8 RHS:17</object>
+<location>on line 22 in file './RTL_LEC/CNeuron.sv'</location>
+<file>./RTL_LEC/CNeuron.sv</file>
+<line>22</line>
+<column>17</column>
+</Occurrence>
+<Occurrence>
+<module>CNeuron</module>
+<object>sum0 LHS:8 RHS:18</object>
+<location>on line 22 in file './RTL_LEC/CNeuron.sv'</location>
+<file>./RTL_LEC/CNeuron.sv</file>
+<line>22</line>
+<column>17</column>
+</Occurrence>
+<Occurrence>
+<module>CNeuron</module>
+<object>sum0 LHS:8 RHS:19</object>
+<location>on line 22 in file './RTL_LEC/CNeuron.sv'</location>
+<file>./RTL_LEC/CNeuron.sv</file>
+<line>22</line>
+<column>17</column>
+</Occurrence>
+<Occurrence>
+<module>CNeuron</module>
+<object>sum1 LHS:8 RHS:16</object>
+<location>on line 28 in file './RTL_LEC/CNeuron.sv'</location>
+<file>./RTL_LEC/CNeuron.sv</file>
+<line>28</line>
+<column>13</column>
+</Occurrence>
+<Occurrence>
+<module>CNeuron</module>
+<object>sum1 LHS:8 RHS:17</object>
+<location>on line 30 in file './RTL_LEC/CNeuron.sv'</location>
+<file>./RTL_LEC/CNeuron.sv</file>
+<line>30</line>
+<column>17</column>
+</Occurrence>
+<Occurrence>
+<module>CNeuron</module>
+<object>sum1 LHS:8 RHS:18</object>
+<location>on line 30 in file './RTL_LEC/CNeuron.sv'</location>
+<file>./RTL_LEC/CNeuron.sv</file>
+<line>30</line>
+<column>17</column>
+</Occurrence>
+<Occurrence>
+<module>CNeuron</module>
+<object>sum1 LHS:8 RHS:19</object>
+<location>on line 30 in file './RTL_LEC/CNeuron.sv'</location>
+<file>./RTL_LEC/CNeuron.sv</file>
+<line>30</line>
+<column>17</column>
+</Occurrence>
+<Occurrence>
+<module>FCNeuron</module>
+<object>sum LHS:8 RHS:23</object>
+<location>on line 12 in file './RTL_LEC/FCNeuron.sv'</location>
+<file>./RTL_LEC/FCNeuron.sv</file>
+<line>12</line>
+<column>12</column>
+</Occurrence>
+<Occurrence>
+<module>NeuralNetCont</module>
+<object>CNT_IN LHS:3 RHS:4</object>
+<location>on line 64 in file './RTL_LEC/NeuralNetCont.sv'</location>
+<file>./RTL_LEC/NeuralNetCont.sv</file>
+<line>64</line>
+<column>18</column>
+</Occurrence>
+</Rule>
+</Category>
+</Design>
+</Reports>

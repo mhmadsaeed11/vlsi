@@ -1,0 +1,255 @@
+================================================================================
+Module (Revised) : NeuralNet 
+Module (Golden)  : NeuralNet 
+================================================================================
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules        36               6
+Library-cells         39            1406
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               36                   36
+OUTPUT               8                    8
+--------------------------------------------
+AND        *      3600                  891
+BUF        *         3                   13
+DFF                439                  439
+DLAT       *         0                    5
+INV        *       279                  608
+MUX        *       426                    0
+NAND       *         0                  155
+NOR        *       229                  355
+OR         *       867                  370
+WIRE       *       144                    0
+XOR        *      1877                  249
+------ word-level --------------------------
+ADD        *        14                    0
+GT         *         8                    0
+MULT       *        16                    0
+WMUX       *        26                    0
+WSEL       *         4                    0
+--------------------------------------------
+Total             7864                 3085
+
+1    NNC_U1/add_64(u3,u3,u3)
+2    CN/add_30_3(u8,u8,u8)
+3    CN/mult_30_3(u8,u8,u16)
+4    CN/add_30_2(u8,u8,u8)
+5    CN/mult_30_2(u8,u8,u16)
+6    CN/add_30_1(u8,u8,u8)
+7    CN/mult_30_1(u8,u8,u16)
+8    CN/mult_28(u8,u8,u16)
+9    CN/add_22_3(u8,u8,u8)
+10   CN/mult_22_3(u8,u8,u16)
+11   CN/add_22_2(u8,u8,u8)
+12   CN/mult_22_2(u8,u8,u16)
+13   CN/add_22_1(u8,u8,u8)
+14   CN/mult_22_1(u8,u8,u16)
+15   CN/mult_20(u8,u8,u16)
+16   P0/gt_46_3(s32,s32,s1)
+17   P0/gt_46_2(s32,s32,s1)
+18   P0/gt_46_1(s32,s32,s1)
+19   P0/gt_46_0(s32,s32,s1)
+20   P1/gt_46_3(s32,s32,s1)
+21   P1/gt_46_2(s32,s32,s1)
+22   P1/gt_46_1(s32,s32,s1)
+23   P1/gt_46_0(s32,s32,s1)
+24   FCN/add_12_7(u8,u8,u8)
+25   FCN/mult_12_8(u8,u8,u16)
+26   FCN/add_12_6(u8,u8,u8)
+27   FCN/mult_12_7(u8,u8,u16)
+28   FCN/add_12_5(u8,u8,u8)
+29   FCN/mult_12_6(u8,u8,u16)
+30   FCN/add_12_4(u8,u8,u8)
+31   FCN/mult_12_5(u8,u8,u16)
+32   FCN/add_12_3(u8,u8,u8)
+33   FCN/mult_12_4(u8,u8,u16)
+34   FCN/add_12_2(u8,u8,u8)
+35   FCN/mult_12_3(u8,u8,u16)
+36   FCN/add_12(u8,u8,u8)
+37   FCN/mult_12_2(u8,u8,u16)
+38   FCN/mult_12(u8,u8,u16)
+================================================================================
+// Command: analyze datapath -wordlevel -verbose
+================================================================================
+Datapath Topologic Structure in Golden design (NeuralNet) 
+--------------------------------------------------------------------------------
+FCN/add_12_7(u8,u8,u8) (100%) L=8 
+0  FCN/add_12_6(u8,u8,u8) cf (0%) 
+   0  FCN/add_12_5(u8,u8,u8) cf (0%) 
+      0  FCN/add_12_4(u8,u8,u8) cf (0%) 
+         0  FCN/add_12_3(u8,u8,u8) cf (0%) 
+            0  FCN/add_12_2(u8,u8,u8) cf (0%) 
+               0  FCN/add_12(u8,u8,u8) cf (0%) 
+                  0  FCN/mult_12(u8,u8,u16)   (12%) 
+                     0  TERM (100%) 
+                     1  TERM (100%) 
+                  1  FCN/mult_12_2(u8,u8,u16)   (12%) 
+                     0  TERM (100%) 
+                     1  TERM (100%) 
+               1  FCN/mult_12_3(u8,u8,u16)   (12%) 
+                  0  TERM (100%) 
+                  1  TERM (100%) 
+            1  FCN/mult_12_4(u8,u8,u16)   (12%) 
+               0  TERM (100%) 
+               1  TERM (100%) 
+         1  FCN/mult_12_5(u8,u8,u16)   (12%) 
+            0  TERM (100%) 
+            1  TERM (100%) 
+      1  FCN/mult_12_6(u8,u8,u16)   (12%) 
+         0  TERM (100%) 
+         1  TERM (100%) 
+   1  FCN/mult_12_7(u8,u8,u16)   (12%) 
+      0  TERM (100%) 
+      1  TERM (100%) 
+1  FCN/mult_12_8(u8,u8,u16)   (12%) 
+   0  TERM (100%) 
+   1  TERM (100%) 
+--------------------------------------------------------------------------------
+CN/add_30_3(u8,u8,u8) (100%) L=4 
+0  CN/add_30_2(u8,u8,u8) cf (0%) 
+   0  CN/add_30_1(u8,u8,u8) cf (0%) 
+      0  CN/mult_28(u8,u8,u16)   (12%) 
+         0  TERM (100%) 
+         1  TERM (100%) 
+      1  CN/mult_30_1(u8,u8,u16)   (12%) 
+         0  TERM (100%) 
+         1  TERM (100%) 
+   1  CN/mult_30_2(u8,u8,u16)   (25%) 
+      0  TERM (100%) 
+      1  TERM (100%) 
+1  CN/mult_30_3(u8,u8,u16)   (25%) 
+   0  TERM (100%) 
+   1  TERM (100%) 
+--------------------------------------------------------------------------------
+CN/add_22_3(u8,u8,u8) (100%) L=4 
+0  CN/add_22_2(u8,u8,u8) cf (0%) 
+   0  CN/add_22_1(u8,u8,u8) cf (0%) 
+      0  CN/mult_20(u8,u8,u16)   (12%) 
+         0  TERM (100%) 
+         1  TERM (100%) 
+      1  CN/mult_22_1(u8,u8,u16)   (0%) 
+         0  TERM (100%) 
+         1  TERM (100%) 
+   1  CN/mult_22_2(u8,u8,u16)   (25%) 
+      0  TERM (100%) 
+      1  TERM (100%) 
+1  CN/mult_22_3(u8,u8,u16)   (25%) 
+   0  TERM (100%) 
+   1  TERM (100%) 
+--------------------------------------------------------------------------------
+P0/gt_46_0(s32,s32,u1) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+P1/gt_46_2(s32,s32,u1) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+P1/gt_46_1(s32,s32,u1) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+P1/gt_46_0(s32,s32,u1) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+NNC_U1/add_64(u3,u3,u3) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+P0/gt_46_3(s32,s32,u1) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+P0/gt_46_2(s32,s32,u1) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+P0/gt_46_1(s32,s32,u1) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+P1/gt_46_3(s32,s32,u1) (100%) L=1 
+0  TERM (100%) 
+1  TERM (100%) 
+--------------------------------------------------------------------------------
+Number of clustering: 12 
+Number of operators in each clustering (Min/Median/Max): 1 1 15 
+================================================================================
+CPU time (delta): 0.02 seconds
+// Flmods merged:
+//   CN/add_30_3 (sim)
+//     CN/add_30_2
+//       CN/add_30_1
+//         CN/mult_30_1 (*)
+//         CN/mult_28 (*)
+//       CN/mult_30_2 (*)
+//     CN/mult_30_3 (*)
+// Flmods merged:
+//   CN/add_22_3 (sim)
+//     CN/add_22_2
+//       CN/add_22_1
+//         CN/mult_22_1 (*)
+//         CN/mult_20 (*)
+//       CN/mult_22_2 (*)
+//     CN/mult_22_3 (*)
+// Flmods merged:
+//   FCN/add_12_7 (sim)
+//     FCN/add_12_6
+//       FCN/add_12_5
+//         FCN/add_12_4
+//           FCN/add_12_3
+//             FCN/add_12_2
+//               FCN/add_12
+//                 FCN/mult_12_2_reduce (*)
+//                 FCN/mult_12_reduce (*)
+//               FCN/mult_12_3_reduce (*)
+//             FCN/mult_12_4_reduce (*)
+//           FCN/mult_12_5_reduce (*)
+//         FCN/mult_12_6_reduce (*)
+//       FCN/mult_12_7_reduce (*)
+//     FCN/mult_12_8_reduce (*)
+// Note: CN/mult_30_3: PPGEN quality evaluated 69% success (nonbooth_4_0)
+// Note: CN/mult_30_2: PPGEN quality evaluated 91% success (nonbooth_4_0)
+// Note: CN/mult_30_1: PPGEN quality evaluated 96% success (nonbooth_4_0)
+// Note: CN/mult_28: PPGEN quality evaluated 92% success (nonbooth_4_0)
+// Note: CN/mult_22_3: PPGEN quality evaluated 73% success (nonbooth_4_0)
+// Note: CN/mult_22_2: PPGEN quality evaluated 89% success (nonbooth_4_0)
+// Note: CN/mult_22_1: PPGEN quality evaluated 91% success (nonbooth_4_0)
+// Note: CN/mult_20: PPGEN quality evaluated 95% success (nonbooth_4_0)
+// Note: FCN/mult_12_8_reduce: PPGEN quality evaluated 91% success (booth_5_opt_0)
+// Note: FCN/mult_12_7_reduce: PPGEN quality evaluated 90% success (booth_5_opt_0)
+// Note: FCN/mult_12_6_reduce: PPGEN quality evaluated 91% success (booth_5_opt_0)
+// Note: FCN/mult_12_5_reduce: PPGEN quality evaluated 90% success (booth_5_opt_0)
+// Note: FCN/mult_12_4_reduce: PPGEN quality evaluated 85% success (booth_5_opt_1)
+// Note: FCN/mult_12_3_reduce: PPGEN quality evaluated 91% success (booth_5_opt_0)
+// Note: FCN/mult_12_2_reduce: PPGEN quality evaluated 90% success (booth_5_opt_0)
+// Note: FCN/mult_12_reduce: PPGEN quality evaluated 91% success (booth_5_opt_0)
+// Flmods merged:
+//   adder_cluster_CN/add_30_3 (sim)
+//     CN/mult_30_3_ppg_adder
+//     CN/mult_30_2_ppg_adder
+//     CN/mult_30_1_ppg_adder
+//     CN/mult_28_ppg_adder
+// Flmods merged:
+//   adder_cluster_CN/add_22_3 (sim)
+//     CN/mult_22_3_ppg_adder
+//     CN/mult_22_2_ppg_adder
+//     CN/mult_22_1_ppg_adder
+//     CN/mult_20_ppg_adder
+// Flmods merged:
+//   adder_cluster_FCN/add_12_7 (sim)
+//     FCN/mult_12_8_reduce_ppg_adder
+//     FCN/mult_12_7_reduce_ppg_adder
+//     FCN/mult_12_6_reduce_ppg_adder
+//     FCN/mult_12_5_reduce_ppg_adder
+//     FCN/mult_12_4_reduce_ppg_adder
+//     FCN/mult_12_3_reduce_ppg_adder
+//     FCN/mult_12_2_reduce_ppg_adder
+//     FCN/mult_12_reduce_ppg_adder
+// Note: add_30_3(clustered): quality evaluated 81% success 
+// Note: add_22_3(clustered): quality evaluated 86% success 
+// Note: add_12_7(clustered): quality evaluated 83% success 

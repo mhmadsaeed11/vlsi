@@ -1,0 +1,20 @@
+xmsim(64): 22.03-s005: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm NeuralNet_test.Classify NeuralNet_test.InData NeuralNet_test.InputImage NeuralNet_test.Learn NeuralNet_test.clk NeuralNet_test.result NeuralNet_test.rst
+Created probe 1
+xcelium> run
+Simulation complete via $finish(1) at time 390 NS + 0
+./NeuralNet_test.sv:111 $finish;
+xcelium> ...Regained control from SimVision
+-------------------------------------
+> run
+xmsim: *E,RNFNSH: Cannot continue simulation due to a previous $finish.
+xcelium> ^C
+xcelium> exit

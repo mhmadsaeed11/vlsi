@@ -1,0 +1,22 @@
+!SESSION 2025-12-07 09:07:15.591 -----------------------------------------------
+eclipse.buildId=2020.12.1
+java.version=12.0.1
+java.vendor=AdoptOpenJDK
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  -project_location ./RTL -project_name Diglab -root_cud ./RTL/Diglab.cud
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -data ./WS -project_location ./RTL -project_name Diglab -root_cud ./RTL/Diglab.cud
+
+!ENTRY euclide 1 100003 2025-12-07 09:07:21.072
+!MESSAGE Installation and system info:
+EuclidE plug-in version: 2020.12.1
+GTK version: 3.22.30
+GTK theme name as given by the OS: Adwaita
+
+!ENTRY euclide 1 100003 2025-12-07 09:07:21.747
+!MESSAGE EuclidE is listening for incoming TCP connections on port 39783
+
+!ENTRY euclide 1 100003 2025-12-07 09:07:21.908
+!MESSAGE Successfully checked out a license for the feature 'EUCLIDE-GUI' from the license server at 27019@132.68.59.69
+
+!ENTRY euclide 1 100003 2025-12-07 09:07:21.935
+!MESSAGE Successfully checked out a license for the feature 'EUCLIDE-INTR-LINT' from the license server at 27019@132.68.59.69

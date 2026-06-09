@@ -1,0 +1,1 @@
+euclide -workspace ./WS -project_location ./RTL -project_name Diglab -root_cud ./RTL/Diglab.cud

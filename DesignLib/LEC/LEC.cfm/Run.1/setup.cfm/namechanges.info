@@ -1,0 +1,27 @@
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:63
+change_names cell NNC_U1/add_64 add_x_1
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:67
+change_names cell P0/gt_46 gt_x_14
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:71
+change_names cell P0/gt_46_I2 gt_x_15
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:75
+change_names cell P0/gt_46_I3 gt_x_16
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:79
+change_names cell P0/gt_46_I4 gt_x_17
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:83
+change_names cell P1/gt_46 gt_x_18
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:87
+change_names cell P1/gt_46_I2 gt_x_19
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:91
+change_names cell P1/gt_46_I3 gt_x_20
+// Name changes in design NeuralNet
+// SOURCE: compile.vsdc:95
+change_names cell P1/gt_46_I4 gt_x_21

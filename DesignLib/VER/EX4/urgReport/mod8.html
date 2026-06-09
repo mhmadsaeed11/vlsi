@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: NeuralNet_Ref</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_NeuralNet_Ref'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_NeuralNet_Ref')">NeuralNet_Ref</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td class="s9 cl rt"> 96.15</td>
+<td class="s9 cl rt"><a href="mod8.html#Line" > 92.31</a></td>
+<td class="s10 cl rt"><a href="mod8.html#Cond" >100.00</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/users/diglab2/mohsen_khaled/DesignLib/VER/EX4/NeuralNet_Ref.sv')">/users/diglab2/mohsen_khaled/DesignLib/VER/EX4/NeuralNet_Ref.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod8.html#inst_tag_9"  onclick="showContent('inst_tag_9')">NeuralNet_tb_top.Ref</a></td>
+<td class="s9 cl rt"> 96.15</td>
+<td class="s9 cl rt"><a href="mod8.html#Line" > 92.31</a></td>
+<td class="s10 cl rt"><a href="mod8.html#Cond" >100.00</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_NeuralNet_Ref'>
+<hr>
+<a name="inst_tag_9"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_9" >NeuralNet_tb_top.Ref</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td class="s9 cl rt"> 96.15</td>
+<td class="s9 cl rt"><a href="mod8.html#Line" > 92.31</a></td>
+<td class="s10 cl rt"><a href="mod8.html#Cond" >100.00</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td class="s9 cl rt"> 96.15</td>
+<td class="s9 cl rt"> 92.31</td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s9 cl rt"> 97.62</td>
+<td class="s9 cl rt"> 97.62</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod1.html#inst_tag_1" >NeuralNet_tb_top</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>FSM</td></tr><tr>
+<td colspan=5>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_NeuralNet_Ref'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod8.html" >NeuralNet_Ref</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>52</td><td>48</td><td>92.31</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>23</td><td>52</td><td>48</td><td>92.31</td></tr>
+</table>
+<pre class="code"><br clear=all>
+22                      begin
+23         1/1          	if (rst == 1) begin
+24         1/1          		state &lt;= 4'h1;
+25         1/1          		counter &lt;= 4'h1;
+26                      	end
+27                      	else
+28                      	
+29                      	begin
+30         1/1          		result &lt;= 8'h00;
+31                      
+32                      // InputImage as required by the design. It must be captured when available.
+33                      // However the design performs convolution and pooling while the ref only
+34                      // produced a result. This means that the InputImage must wait more cycles in
+35                      // the ref before we can evaluate the result. In the meantime, more InputImage
+36                      // enter the system, so we must save them all. For this we need a buffer of
+37                      // size 2 : InputImage_Cur and InputImage_Cur_1.
+38                      // InputImage_Cur_1 captures the input (InputImage) at counter = e, 12, 16 (Hexa) - new f 13 17
+39                      // InputImage_Cur captures InputImage_Cur_1 at counter = 10, 14, 18 (hexa)
+40         1/1                if (counter &gt; 8'b0001011)
+41         1/1                  casex(counter)
+42                                  8'bxxxxxx10:
+43         1/1                           InputImage_Cur_2 &lt;= InputImage;
+44                                  8'bxxxxxx11:
+45         1/1                           InputImage_Cur_1 &lt;= InputImage_Cur_2;
+46                                  8'bxxxxxx00:
+47         1/1                           InputImage_Cur &lt;= InputImage_Cur_1;
+                        MISSING_DEFAULT
+                        MISSING_ELSE
+48                              endcase
+49                                  
+50                      		
+51         1/1          		case(state)
+52                      			
+53                      			4'h1:    //rst
+54                      			begin
+55         1/1          				state &lt;= state + 1;
+56         1/1          				counter &lt;= counter + 1;
+57                      			end
+58                      			
+59                      			4'h2:    //learn 10 cycles
+60                      			begin
+61         1/1          				state &lt;= state + 1;
+62         1/1          				counter &lt;= counter + 1;
+63         1/1                          if (counter &lt; 4'hb) 
+64         1/1                              state &lt;= 4'h2;
+65                                      else
+66         1/1                              state &lt;= 4'h3;
+67                      			end
+68                      			
+69                      			4'h3:    // convolution 4 cycles
+70                      			begin
+71         1/1          				state &lt;= state + 1;
+72         1/1          				counter &lt;= counter + 1;
+73         1/1                          if (counter &lt; 4'hf)
+74         1/1                              state &lt;= 4'h3;
+75                                      else
+76         1/1                              state &lt;= 4'h4;
+77                      			end
+78                      
+79                      			4'h4:    //pooling
+80                      			begin
+81         1/1          				state &lt;= state + 1;
+82         1/1          				counter &lt;= counter + 1;
+83                      			end
+84                      
+85                      			4'h5:
+86                      			begin
+87         1/1          				state &lt;= state + 1;
+88         1/1                          counter &lt;= counter + 1;
+89         1/1          				case(InputImage_Cur)
+90         1/1          					72'h01ff01ff01ff01ff01:result &lt;= 8'h08;
+91         1/1          					72'hff01ff01ff01ff01ff:result &lt;= 8'hf8;
+92         1/1          					72'hffff01ff01ff01ffff:result &lt;= 8'h04;
+93         <font color = "red">0/1     ==>  					72'h01ffffff01ffffff01:result &lt;= 8'h04;</font>
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+94                      				endcase
+95                      			end
+96                      			
+97                      			4'h6:
+98                      			begin
+99         1/1          				state &lt;= state + 1;
+100        1/1                          counter &lt;= counter + 1;
+101        1/1          				case(InputImage_Cur)
+102        1/1          					72'h01ff01ff01ff01ff01:result &lt;= 8'hf8;
+103        1/1          					72'hff01ff01ff01ff01ff:result &lt;= 8'h08;
+104        1/1          					72'hffff01ff01ff01ffff:result &lt;= 8'hfc;
+105        <font color = "red">0/1     ==>  					72'h01ffffff01ffffff01:result &lt;= 8'hfc;</font>
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+106                     				endcase
+107                     			end
+108                     			
+109                     			4'h7:
+110                     			begin
+111        1/1          				state &lt;= state + 1;
+112        1/1                          counter &lt;= counter + 1;
+113        1/1          				case(InputImage_Cur)
+114        1/1          					72'h01ff01ff01ff01ff01:result &lt;= 8'h04;
+115        1/1          					72'hff01ff01ff01ff01ff:result &lt;= 8'hfc;
+116        1/1          					72'hffff01ff01ff01ffff:result &lt;= 8'h08;
+117        <font color = "red">0/1     ==>  					72'h01ffffff01ffffff01:result &lt;= 8'h00;</font>
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+118                     				endcase
+119                     			end
+120                     			
+121                     			4'h8:
+122                     			begin
+123        1/1          				state &lt;= 4'h5;
+124        1/1                          counter &lt;= counter + 1;
+125        1/1          				case(InputImage_Cur)
+126        1/1          					72'h01ff01ff01ff01ff01:result &lt;= 8'h04;
+127        1/1          					72'hff01ff01ff01ff01ff:result &lt;= 8'hfc;
+128        1/1          					72'hffff01ff01ff01ffff:result &lt;= 8'h00;
+129        <font color = "red">0/1     ==>  					72'h01ffffff01ffffff01:result &lt;= 8'h08;</font>
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+130                     				endcase
+131                     			end
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod8.html" >NeuralNet_Ref</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">Conditions</td><td>4</td><td>4</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">Logical</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="s10"><td class="lf">Event</td><td>2</td><td>2</td><td>100.00</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       23
+ EXPRESSION (rst == 1'b1)
+            ------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       21
+ EXPRESSION (posedge clk or posedge rst)
+             -----1-----    -----2-----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>1</td><td>-</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>-</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_9">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+  </ul>
+  <ul name="tag_NeuralNet_Ref">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

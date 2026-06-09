@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<summary>
+
+<csum>
+<row><result>Uncompared</result><status>Incomplete</status><root></root></row>
+</csum>
+<usage>
+<row><Run>1</Run><CPU>0</CPU><Memory>0</Memory><Status>Running</Status></row>
+</usage>
+<compare>
+</compare>
+
+</summary>

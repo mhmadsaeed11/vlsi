@@ -1,0 +1,21 @@
+simSetSimulator "-vcssv" -exec "./simv" -args " " -uvmDebug on
+debImport "-i" "-simflow" "-dbdir" "./simv.daidir"
+verdiWindowResize -win $_Verdi_1 "1010" "242" "900" "700"
+srcTBInvokeSim
+verdiWindowResize -win $_Verdi_1 "2085" "212" "900" "700"
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.vif" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+srcHBSelect "NeuralNet_tb_top.dut" -win $_nTrace1
+wvCreateWindow
+srcHBAddObjectToWave -clipboard
+wvDrop -win $_nWave3
+srcTBRunSim
+srcFindScope -open -win $_nTrace1
+srcFindScope -selectscope 1
+debExit

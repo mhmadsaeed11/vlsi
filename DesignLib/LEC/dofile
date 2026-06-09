@@ -1,0 +1,38 @@
+// open a logfile and replace the existing logfile (if exists)
+set log file out.log -replace
+set compare effort low
+
+read library -Both -Replace  -sensitive  -Statetable  -Liberty /tools/kits/tower/PDK_TS18SL/FS120_STD_Cells_0_18um_2005_12/DW_TOWER_tsl18fs120/2005.12/synopsys/2004.12/models/tsl18fs120_typ.lib 
+
+
+read design  ./RTL_LEC/CNeuron.sv ./RTL_LEC/FCNeuron.sv ./RTL_LEC/NeuralNetCont.sv ./RTL_LEC/Pooling.sv ./RTL_LEC/Weights.sv  ./RTL_LEC/NeuralNet.sv  -SYS -Golden -continuousassignment Bidirectional   -nokeep_unreach -norangeconstraint -NOE
+
+elaborate design
+
+read design  ./NeuralNet_syn_lec.v -Verilog -Revised -sensitive -continuousassignment Bidirectional   -nokeep_unreach   -nosupply
+
+Set flatten model -gated_clock
+
+// Disregard gated clocks as a reason for non-equivalance
+
+//read setup information compile.vsdc -type vsdc
+// Make each module unique (i.e. hierA/ModuleA != hierB/ModuleA). A must for hierarchical //compare
+read setup information compile.vsdc -type vsdc
+uniquify -all
+
+// Write Hierarchical dofile with wordlevel (reverse engineering algorithm that takes longer)
+write hier_compare dofile hier.do -replace -prepend_string "analyze datapath -module -threads 4 ; analyze datapath -wordlevel -verbose" -usage
+
+// Write Hierarchical dofile without wordlevel
+//write hier_compare dofile hier.do -replace -prepend_string "analyze datapath -module -threads 4 ; analyze datapath -verbose" -usage
+
+// set system mode as lec (when NOT running hierarchical compare)
+//set system mode lec
+
+set compare effort low
+
+run hier_compare hier.do
+// run hier_compare hier.do -root_module Encoder Encoder
+// close the logfile
+set log file
+

@@ -1,0 +1,35 @@
+In synthesis, the tool reports of regs being removed - maybe I can use this in LEC
+ - use the manual of the error message to prevent register removal
+
+Gate level simulation ? In UVM ?
+Power Grid analysis ?
+
+Without :
+set compile_seqmap_propagate_constants  false
+set compile_seqmap_propa-gate_high_effort false
+Lec does not match
+
+the default net names added by synopsys are probably OK
+
+- synthesize
+  different attempts : compile, ultra, different constraints
+  reports : timing etc
+
+compile : 10n/5.6  8166  9.9mW
+NO compile : 5n/4.9  8191  10mW
+compile : 2n/3.09  10503  28.6mW
+ultra   : 2n/2.38  9669  25.8
+
+write_sdf NN.sdf
+
+
+GL_sim
+Simulation commands in : compile
+There are many error/warning messages in compiling all.v
+The same happens with xmelab
+Despite this the GL_sim still runs
+
+
+DFT
+script.tcl - only synthesize
+dft.tcl runs the complete script

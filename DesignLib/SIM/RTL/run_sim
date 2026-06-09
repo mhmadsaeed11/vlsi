@@ -1,0 +1,28 @@
+#!/bin/csh
+history > .history.out
+echo ""
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work -VTIMESCALE 1ns/100fs $1.sv       >& .run_sim.out
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work -VTIMESCALE 1ns/100fs $1_test.sv >>& .run_sim.out
+xmelab -disable_sem2009  -access +rwc $1_test                                  >>& .run_sim.out
+cat .run_sim.out
+set RUN_SIM = `grep \* .run_sim.out | wc -l`
+
+if($RUN_SIM == 0) then
+  xmsim -gui $2 $3 $1_test &
+  echo ""
+  echo "========================"
+  echo "run_sim:  xmsim (simvision) launched"
+  echo "========================"
+  echo ""
+else
+  echo ""
+  echo "========================"
+  echo "run_sim:  ERRORS FOUND !"
+  echo "========================"
+  echo ""
+endif
+
+sleep 5
+sleep 5
+
+       

@@ -1,0 +1,5 @@
+// This directory contains reports for project $project.
+// Each summary.index.txt(xml) is the summary for one verification.
+// The latest verification summary is in the report with the largest index.
+// Use LEC command httpd to review summary.index.xml.
+// Do not modify any dofile, thank you.

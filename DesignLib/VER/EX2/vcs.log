@@ -1,0 +1,616 @@
+Command: /users/diglab2/mohsen_khaled/DesignLib/VER/EX2/./simv +UVM_VERBOSITY=UVM_MEDIUM +UVM_TR_RECORD +UVM_LOG_RECORD +verbose=1 +ntb_random_seed=244 -l vcs.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12_Full64; Runtime version R-2020.12_Full64;  Dec 14 10:06 2025
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test NeuralNet_test...
+UVM_INFO NeuralNet_driver.sv(28) @ 0: uvm_test_top.ml_env.ml_agent.ml_drvr [] Drive Function of Driver
+UVM_INFO NeuralNet_driver.sv(30) @ 0: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+UVM_INFO NeuralNet_sequencer.sv(27) @ 0: uvm_test_top.ml_env.ml_agent.ml_seqr@@ml_seq [] Randomize Try0
+UVM_INFO NeuralNet_driver.sv(30) @ 0: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  x
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 5: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 10: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  x
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 15: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 20: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 25: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 30: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 35: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 40: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 45: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 50: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 55: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 60: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 65: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 70: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 75: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 80: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 85: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 90: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 95: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 100: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 105: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000001
+ml_pkt.driver.InputImage =000000000000000001
+UVM_INFO NeuralNet_driver.sv(30) @ 110: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 115: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 120: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 125: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 130: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 135: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 140: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 145: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+ml_pkt_odd.sequencer.InputImage =000000000000000003
+ml_pkt.driver.InputImage =000000000000000003
+UVM_INFO NeuralNet_driver.sv(30) @ 150: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 155: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 160: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 165: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 170: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 175: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 180: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 185: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+ml_pkt_odd.sequencer.InputImage =000000000000000005
+ml_pkt.driver.InputImage =000000000000000005
+UVM_INFO NeuralNet_driver.sv(30) @ 190: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 195: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 200: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  4
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 205: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 210: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  4
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 215: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 220: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 225: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000007
+ml_pkt.driver.InputImage =000000000000000007
+UVM_INFO NeuralNet_driver.sv(30) @ 230: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 235: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 240: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 245: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 250: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 255: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 260: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 265: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000009
+ml_pkt.driver.InputImage =000000000000000009
+UVM_INFO NeuralNet_driver.sv(30) @ 270: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 275: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 280: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 285: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 290: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 295: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 300: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 305: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000000b
+ml_pkt.driver.InputImage =00000000000000000b
+UVM_INFO NeuralNet_driver.sv(30) @ 310: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 315: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 320: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 325: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 330: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 335: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 340: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 345: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000000d
+ml_pkt.driver.InputImage =00000000000000000d
+UVM_INFO NeuralNet_driver.sv(30) @ 350: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 355: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 360: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 365: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 370: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 375: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 380: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 385: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000000f
+ml_pkt.driver.InputImage =00000000000000000f
+UVM_INFO NeuralNet_driver.sv(30) @ 390: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 395: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 400: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 405: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 410: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 415: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 420: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 425: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000011
+ml_pkt.driver.InputImage =000000000000000011
+UVM_INFO NeuralNet_driver.sv(30) @ 430: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 435: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 440: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 445: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 450: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 455: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 460: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 465: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000013
+ml_pkt.driver.InputImage =000000000000000013
+UVM_INFO NeuralNet_driver.sv(30) @ 470: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 475: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 480: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 485: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 490: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 495: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 500: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 505: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000015
+ml_pkt.driver.InputImage =000000000000000015
+UVM_INFO NeuralNet_driver.sv(30) @ 510: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 515: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 520: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 525: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 530: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 535: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 540: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 545: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000017
+ml_pkt.driver.InputImage =000000000000000017
+UVM_INFO NeuralNet_driver.sv(30) @ 550: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 555: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 560: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 565: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 570: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 575: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 580: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 585: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000019
+ml_pkt.driver.InputImage =000000000000000019
+UVM_INFO NeuralNet_driver.sv(30) @ 590: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 595: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 600: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 605: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 610: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 615: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 620: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 625: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000001b
+ml_pkt.driver.InputImage =00000000000000001b
+UVM_INFO NeuralNet_driver.sv(30) @ 630: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 635: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 640: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 645: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 650: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 655: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 660: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 665: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000001d
+ml_pkt.driver.InputImage =00000000000000001d
+UVM_INFO NeuralNet_driver.sv(30) @ 670: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 675: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 680: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 685: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 690: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 695: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 700: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 705: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000001f
+ml_pkt.driver.InputImage =00000000000000001f
+UVM_INFO NeuralNet_driver.sv(30) @ 710: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 715: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 720: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 725: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 730: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 735: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 740: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 745: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000021
+ml_pkt.driver.InputImage =000000000000000021
+UVM_INFO NeuralNet_driver.sv(30) @ 750: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 755: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 760: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 765: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 770: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 775: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 780: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 785: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000023
+ml_pkt.driver.InputImage =000000000000000023
+UVM_INFO NeuralNet_driver.sv(30) @ 790: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 795: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 800: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 805: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 810: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 815: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 820: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 825: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000025
+ml_pkt.driver.InputImage =000000000000000025
+UVM_INFO NeuralNet_driver.sv(30) @ 830: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 835: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 840: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 845: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 850: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 855: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 860: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 865: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000027
+ml_pkt.driver.InputImage =000000000000000027
+UVM_INFO NeuralNet_driver.sv(30) @ 870: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 875: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 880: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 885: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 890: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 895: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 900: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 905: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000029
+ml_pkt.driver.InputImage =000000000000000029
+UVM_INFO NeuralNet_driver.sv(30) @ 910: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 915: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 920: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 925: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 930: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 935: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 940: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 945: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000002b
+ml_pkt.driver.InputImage =00000000000000002b
+UVM_INFO NeuralNet_driver.sv(30) @ 950: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 955: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 960: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 965: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 970: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 975: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 980: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 985: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000002d
+ml_pkt.driver.InputImage =00000000000000002d
+UVM_INFO NeuralNet_driver.sv(30) @ 990: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 995: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1000: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1005: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1010: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1015: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1020: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1025: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000002f
+ml_pkt.driver.InputImage =00000000000000002f
+UVM_INFO NeuralNet_driver.sv(30) @ 1030: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1035: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1040: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1045: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1050: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1055: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1060: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1065: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000031
+ml_pkt.driver.InputImage =000000000000000031
+UVM_INFO NeuralNet_driver.sv(30) @ 1070: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1075: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1080: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1085: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1090: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1095: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1100: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1105: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000033
+ml_pkt.driver.InputImage =000000000000000033
+UVM_INFO NeuralNet_driver.sv(30) @ 1110: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1115: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1120: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1125: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1130: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1135: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1140: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1145: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000035
+ml_pkt.driver.InputImage =000000000000000035
+UVM_INFO NeuralNet_driver.sv(30) @ 1150: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1155: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1160: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1165: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1170: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1175: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1180: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1185: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000037
+ml_pkt.driver.InputImage =000000000000000037
+UVM_INFO NeuralNet_driver.sv(30) @ 1190: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1195: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1200: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1205: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1210: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1215: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1220: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1225: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =000000000000000039
+ml_pkt.driver.InputImage =000000000000000039
+UVM_INFO NeuralNet_driver.sv(30) @ 1230: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1235: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1240: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1245: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1250: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1255: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1260: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1265: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt_odd.sequencer.InputImage =00000000000000003b
+ml_pkt.driver.InputImage =00000000000000003b
+UVM_INFO NeuralNet_driver.sv(30) @ 1270: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=254
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1275: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1280: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  2
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1285: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 1290: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  6
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 1295: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+$finish called from file "NeuralNet_test_tb.sv", line 47.
+$finish at simulation time                 1300
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1300 ns
+CPU Time:      0.250 seconds;       Data structure size:   0.5Mb
+Sun Dec 14 10:06:05 2025

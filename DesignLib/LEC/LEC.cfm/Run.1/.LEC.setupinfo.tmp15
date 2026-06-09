@@ -1,0 +1,5 @@
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P1',1,'NeuralNet','Pooling_0',17,'compile.vsdc',0,28,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','P0',1,'NeuralNet','Pooling_1',17,'compile.vsdc',0,29,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','DP_OP_106J1_124_4341',1,'NeuralNet','NeuralNet_DP_OP_106J1_124_4341_J1_0',17,'compile.vsdc',0,99,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','DP_OP_105J1_123_2433',1,'NeuralNet','NeuralNet_DP_OP_105J1_123_2433_J1_0',17,'compile.vsdc',0,103,-1,0);
+INSERT INTO setupinfo_org VALUES (1,'NeuralNet','DP_OP_104J1_122_2433',1,'NeuralNet','NeuralNet_DP_OP_104J1_122_2433_J1_0',17,'compile.vsdc',0,107,-1,0);

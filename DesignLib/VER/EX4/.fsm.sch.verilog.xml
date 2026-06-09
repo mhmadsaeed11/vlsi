@@ -1,0 +1,8 @@
+<Command name="schRTLInfo"  delimiter="."  >
+<RTLBlock >
+<RTLInfo   name="CUR_ST_0"  type="2"  fileName="./NeuralNetCont.sv"  >
+    <Seg beginLine="14"  endLine="56"  />
+  </RTLInfo>
+<Instance name="NeuralNet_tb_top.dut.NNC_U1"  />
+</RTLBlock>
+</Command>

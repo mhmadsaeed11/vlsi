@@ -1,0 +1,1000 @@
+     1	11:44	rm -rf urgReport/
+     2	11:46	vi
+     3	11:50	make > riri
+     4	11:50	vi riri
+     5	11:51	mkdir urgReport
+     6	11:52	ls urgReport/
+     7	11:52	urg -dir coverage db
+     8	11:54	vi make
+     9	8:43	chmod -r 777 elik_2/
+    10	8:44	chmod 777 elik_2/*/*
+    11	8:44	chmod 777 elik_2/
+    12	8:45	ls -l elik_2/
+    13	8:45	ls -l elik_2/*
+    14	8:45	cd elik_2/
+    15	8:46	chmod 777 elik_2/*
+    16	8:48	chmod 777 *
+    17	10:04	create_clock -name "clk" -period 2 -waveform {0 1 } {clk }
+    18	11:01	-man set_scan_configuration
+    19	11:27	cd eliya_yaacov/DesignLib/LEC/
+    20	12:57	dv
+    21	13:04	eliya_yaacov/DesignLib/LEC
+    22	13:08	vi syn2.tcl
+    23	13:14	cd eliya_yaacov/DesignLib/LEC
+    24	13:14	cd RTL_LEC/
+    25	13:17	diff CNeuron.sv CNeuron.sv_org
+    26	12:29	oowrite eliya_yaacov_BE.odt &
+    27	12:30	cd DesignLib/innovus/
+    28	12:32	thank you
+    29	13:43	cd eliya_yaacov/
+    30	13:59	cd ../SIM/
+    31	14:00	cd ../SYN/
+    32	14:00	grep clk *
+    33	8:15	mk_env or_roi
+    34	8:16	mk_env or_roy
+    35	8:17	\rm -r or_roi/
+    36	8:28	cd ../../../
+    37	8:28	mkdir pre2w
+    38	8:28	mv pre2w/ pre2
+    39	8:29	echo $PS1
+    40	8:29	echo $PS
+    41	8:30	hostname
+    42	8:31	cd or_roy/DesignLib/
+    43	8:33	rm -rvf WS
+    44	8:38	export PS1="\u@\h:\w"
+    45	8:38	PS1="\u@\h:\w"
+    46	8:42	cd ~/utils/
+    47	8:43	cp ../../diglab1/utils/ReportSim.odt ../or_roy/or_roy_Sim.odt
+    48	8:43	cd ../or_roy/
+    49	8:48	which run_sim
+    50	9:20	exec bash
+    51	9:41	./run_sim CNeuron
+    52	10:15	./run_sim Weights &
+    53	10:37	./run_sim CNeuron &
+    54	10:59	./run_sim Pooling &
+    55	11:16	run_sim FCNeuron &
+    56	10:05	su diglab2
+    57	10:05	cd ~diglab2
+    58	10:06	cp ~diglab4/utils/ReportSim.odt .
+    59	8:25	\327\232\327\223 -\327\232\327\220\327\250
+    60	8:25	oowrite or_roy_Sim.odt &
+    61	9:30	run_Top > /dev/null
+    62	10:07	cd ../../VER/EX1/
+    63	10:08	which vim
+    64	10:08	vim NeuralNet_driver.sv
+    65	10:29	cd ../../SIM/
+    66	12:09	\327\221\327\232\327\247\327\251\327\250
+    67	8:43	run_sim NeuralNetCont.sv
+    68	8:51	cd livnat_eliya
+    69	9:34	ls EX1/
+    70	12:19	\327\221\327\222 ..
+    71	8:25	cd EX4/
+    72	9:02	:q!
+    73	9:05	ls .Makefile.swp
+    74	9:05	rm .Makefile.swp
+    75	9:08	Make
+    76	8:29	oowrite
+    77	8:33	cd DesignLib/VER/
+    78	8:34	cd .openoffice/
+    79	8:34	rm -rf 4
+    80	8:34	oowrite or_roy_Ver.odt &
+    81	8:35	ls 4
+    82	8:36	oowrite or_roy_Ver.odt
+    83	8:36	or_roy_Ver.odt
+    84	8:38	kill -9 17358
+    85	8:38	man kill
+    86	8:39	kill -9 oowrite
+    87	8:39	ps -aux | grep diglab2 | grep oowrite
+    88	8:39	kill -9 9108
+    89	8:39	kill -9 18233
+    90	8:40	htop
+    91	8:42	kill -9 22143
+    92	8:45	cd DesignLib/VER/EX3
+    93	8:47	euclide
+    94	8:48	realpath ../../SIM/WS
+    95	8:49	realpath .
+    96	10:17	urg -dir coverage.db
+    97	10:29	cd ../../
+    98	10:32	oowrite or_roy_BE.odt &
+    99	10:32	oowrite or_roy
+   100	10:35	cd ../../../SYN/
+   101	10:42	cd or_roy/
+   102	10:48	realpath ../SIM/RTL/
+   103	10:48	vim prep syn.tcl
+   104	10:49	vim prep/syn.tcl
+   105	11:00	create_clock -name "clk" -period 2 -waveform { 0 1 } { clk }
+   106	11:46	\327\247\327\241\327\237\327\220
+   107	11:46	\327\221\327\222 \327\222\327\233\327\220
+   108	11:55	\327\247\327\247\327\241\327\237\327\220
+   109	12:07	less scandef
+   110	9:05	ps -aux
+   111	9:05	ps -aux | grep diglaps #+1721801199
+   112	9:06	ps -aux | grep diglab2 | grep design
+   113	10:55	cs innovus/
+   114	8:35	euclid &
+   115	8:35	cd or_roy/DesignLib/SIM/
+   116	8:36	vim ./start_euclide
+   117	8:36	euclide &
+   118	8:38	cd ../SYN
+   119	8:46	less top.v
+   120	8:46	less top.io
+   121	8:47	vim NeuralNet.sdc
+   122	8:55	ksnap &
+   123	8:56	\source glnets.rc
+   124	8:56	less glnets.src
+   125	8:56	man source
+   126	8:58	jpbs
+   127	8:31	mk_env daniel_vlad
+   128	8:54	oowrite daniel_vlad_sim.odt &
+   129	8:54	oowrite daniel_vladimir_sim.odt &
+   130	8:55	oowrite daniel_vlad_Sim.odt &
+   131	9:23	start_Euclide
+   132	9:33	cd daniel_vlad
+   133	9:34	ls RTL
+   134	9:35	cc RTL/
+   135	9:37	run_sim Weightspwd
+   136	10:54	start_euclid
+   137	11:03	cd livnat_eliya/
+   138	11:04	more CNeuron.sv
+   139	11:24	...
+   140	11:24	..
+   141	11:27	start_euclideps
+   142	10:45	ksanpshot &
+   143	8:50	ls-ls
+   144	13:32	vi mk_env
+   145	8:59	cd hila_ofri/DesignLib/VER/EX1
+   146	9:01	nedit NeuralNet_test_tb.sv
+   147	11:39	signLib/VER/EX1
+   148	8:48	$ oowrite shai_sean_sim.odt &
+   149	9:00	cp -r ../../diglab4/Desktop/PDFs\ 2024.11.12/ .
+   150	9:01	cp -r ../../diglab4/Desktop/RTL\ 2024.11.12/ .
+   151	8:57	cd hila_ofri/Desigevince /eda/cadence/202cd //
+   152	12:01	cd hila_ofri/Des#+1731578559
+   153	12:54	ce/2022-23/RHELx86/CONFRML_22#+1731581658
+   154	8:56	Makefile
+   155	10:20	cd /users/diglab2/shai_sean/D#+1732004448
+   156	10:45	cat tst1044.txt
+   157	10:45	cat tst1044.txt | grep Input
+   158	11:21	cd /users/diglab2/shai_sean/D#+1732008084
+   159	8:43	mk_env shadi_naecp #+1733121832
+   160	8:46	cp Weights.sv Weightscp ~digl#+1733123758
+   161	9:19	cp ~diglab4/hi-hi/DesignLib/SIM/start_euclide .
+   162	9:36	oowrite shadi_naeel_Sim.odt &
+   163	9:37	oowrite shadi_naeel_Sim.odt
+   164	12:38	pwdf
+   165	12:39	cp *.sv *.sv_old
+   166	12:40	cp CNeuron.sv CNeuron.sv_shadi
+   167	12:40	cp FCNeuron.sv FCNeuron.sv_shadi
+   168	12:40	cp NeuralNet.sv NeuralNet.sv_shadi
+   169	12:40	cp NeuralNetCont.sv NeuralNetCont.sv_shadi
+   170	12:40	cp Pooling.sv Pooling.sv_shadi
+   171	12:41	cp Weights.sv Weights.sv_shadi
+   172	12:42	cp ~diglab4/hi-hi/DesignLib/SIM/RTcp ~diglab4/hi-hi/DesignLib/S#+1733136183
+   173	8:32	cd ~
+   174	8:32	ls -a
+   175	8:32	mv .openoffice/ .openoffice_2024_12_03
+   176	11:18	cd /users/diglab2/shai_sean\/DesignLib/LECc#+1733217999
+   177	11:43	cat glnets.src
+   178	11:00	chmod 755 utils/
+   179	11:00	chmod 755 utils
+   180	11:01	cd utils/DesignLib/SIM/RTL/
+   181	8:03	mk_env Mirael-marlen
+   182	9:18	oowrite Mirael-marlen_Sim.odt
+   183	9:26	star_dp_wrap.sh
+   184	9:42	cp Weights_test.sv Weights_test1.sv
+   185	10:10	cp Weights.sv Weights.sv_mm
+   186	10:11	cp ~diglab4/hi-hi/DesignLib/SIM/RTL/Weightcp ~diglab4/hi-hi/Des#+1733991104
+   187	10:20	vi Weights.sv_mm
+   188	8:50	cd DesignLib/SYN
+   189	8:58	cd design_vision
+   190	9:12	vi syn_Copy.tcl
+   191	9:13	cp syn.tcl syn.tcl_shadi_Naeel
+   192	9:13	vo syn.tcl
+   193	9:14	cp syn_Copy.tcl syn.tcl
+   194	9:30	cd WORK/
+   195	11:44	cd shadi_naeel/
+   196	12:03	vi dofile
+   197	12:05	lec -CCDXL
+   198	12:11	dc ..
+   199	12:24	create_clock I39/CIN -name clk -period 6 -create_clock I39#+1734344788
+   200	8:27	cd yanir_rom/
+   201	8:32	create_clock create_clock I39/CIN -name clcreate_clock create_clock I39/CIN -name clk -period 6 -wav#+1734344930##+1734503537
+   202	8:32	.innovus
+   203	8:55	\327\240\327\242
+   204	11:27	cd UVM/EX1
+   205	11:28	cd UVM
+   206	11:29	cd /users/diglabN/yanir_rom/DesignLib/UVM/cd /#+1734514189
+   207	8:45	oowrite Mirael-marlen_Ver.odt &
+   208	8:59	ppwd
+   209	9:00	cat NeuralNet_test_tb.sv | more
+   210	9:03	cat NeuralNet_driver.sv | more
+   211	9:09	vi NeuralNet_test_tb.sv
+   212	9:55	cd /
+   213	9:55	cdd
+   214	9:56	M
+   215	9:56	Mirael - marleen
+   216	9:56	Mirael-marleen
+   217	9:57	Mirael-marlen
+   218	9:59	cd /users/diglab2/Mirael-marlen/DesignLib/cd /user#+1734596275
+   219	10:19	simv -gui
+   220	10:51	cd Mirael-marlen/DesignLib/VER/EX3
+   221	10:52	cd /users
+   222	10:53	cd /Mirael-marlen
+   223	10:53	cd /diglab2
+   224	10:54	cd /VER
+   225	11:21	make | grep c_InputImage
+   226	11:26	cp ~diglab4/hi-hi/DesignLib/VER/EX3/Neuralcp ~diglab4/hi-hi/DesignLib/VER/EX3/NeuralNet#+1734600410
+   227	11:39	[diglab2@vlsi-ria57 | ~/Mirael-marlen/Desi[diglab2@vlsi-ria57 | ~/Mirael-marlen/DesignL#+1734601657
+   228	12:09	vcs -help | more
+   229	11:07	oowrite Mirael-marlen_BE.odt &
+   230	11:33	cd Mirael-marlen/
+   231	11:36	cp syn.tcl syn.tcl_Mi
+   232	11:37	cp ~diglab4/hi-hi/DesignLib/SYN/syn.tcl sycp ~diglab4#+1734860245
+   233	11:38	cp syn.tcl_riad syn.tcl
+   234	13:29	ps -all
+   235	13:30	kill -9 12553
+   236	13:30	kill -9 19516
+   237	13:30	kill -9 22888
+   238	13:30	kill -9 32052
+   239	13:31	cd dft
+   240	13:39	set_scan_configuration
+   241	14:17	cd users/
+   242	14:18	cd diglab2
+   243	14:18	cd Mirael-marlen
+   244	9:29	mk_env aya_sama
+   245	9:33	gedit ssss
+   246	9:34	gedit ssss &
+   247	9:50	star_euclide
+   248	9:52	$start_euclide
+   249	9:54	cd ./DesignLib/
+   250	9:56	ls -ls WS
+   251	9:58	gedit &
+   252	9:59	gedit CNeuron.sv &
+   253	10:03	ls -ls *pdf
+   254	10:04	firefox BackendInfo.pdf &
+   255	10:16	cd Desktop/
+   256	10:16	chmod 777 old/*
+   257	10:17	rm -rf old
+   258	10:17	ls -ls old/
+   259	10:17	chmod 777 old
+   260	10:18	cd old/
+   261	10:18	rm *
+   262	10:27	gedit Weights_test.sv &
+   263	10:55	cd daniel_vlad/
+   264	10:57	cd hila_ofri/
+   265	10:57	cd DesignLib//SIM/
+   266	10:59	more ./start_euclide
+   267	10:59	cd aya_sama/DesignLib/SIM
+   268	10:59	./start_euclide
+   269	11:06	run_sim CNeuron &
+   270	11:48	sun_sim pooling &
+   271	11:48	run_sim Pooling &
+   272	9:02	cd /users/diglabN/yanir_rom/DesignLib/VER/EX2
+   273	9:46	makee
+   274	9:01	acroread &
+   275	9:01	foxit
+   276	9:01	foxitreader
+   277	9:02	~gabi/FoxitReader &
+   278	10:15	cd /users/diglabN/student1_student2/DesignLib/VER/EX1
+   279	10:25	make Inputimage
+   280	10:26	make InputImage
+   281	11:33	cd /users/diglabN/aya_sama/DesignLib/VER/EX1
+   282	11:34	cd /users/diglabN/aya_sama/DesignLib/VER/EX2
+   283	11:38	ml_pkt_odd.sequencer.InputImage =00000000000000000b
+   284	11:38	ml_pkt.driver.InputImage =000000000000000009
+   285	11:38	ml_pkt_odd.sequencer.InputImage =000000000000000009
+   286	11:38	ml_pkt.driver.InputImage =000000000000000007
+   287	11:38	ml_pkt_odd.sequencer.InputImage =000000000000000007
+   288	11:38	ml_pkt.driver.InputImage =000000000000000005
+   289	11:38	ml_pkt_odd.sequencer.InputImage =000000000000000005
+   290	11:38	ml_pkt.driver.InputImage =000000000000000003
+   291	11:38	ml_pkt_odd.sequencer.InputImage =000000000000000003
+   292	11:38	ml_pkt.driver.InputImage =000000000000000001
+   293	11:38	ml_pkt_odd.sequencer.InputImage =000000000000000001
+   294	11:39	ml_pkt.driver.InputImage =00000000000000000b
+   295	11:50	finish_item ( ml_pkt_odd ) ;
+   296	11:50	$display ( "ml_pkt_odd.sequencer.InputImage =%h", ml_pkt_odd.InputImage ) ;
+   297	11:50	i = i + 2 ;
+   298	11:50	ml_pkt_odd.InputImage = i+1 ;
+   299	11:50	start_item ( ml_pkt_odd ) ;
+   300	11:50	repeat ( 6 ) begin
+   301	12:12	cd /users/diglabN/student1_student2/DesignLib/VER/EX3
+   302	13:09	cp NeuralNet_sequencer.sv NeuralNet_sequencer.sv_aya
+   303	14:01	vcs -help .
+   304	8:47	cd /users/diglabN/aya_sama/DesignLib/SYN
+   305	8:49	sama_aya
+   306	10:36	cd utils/DesignLib/SYN/DFT/
+   307	10:36	more syn.tcl
+   308	12:31	/users/diglabN/aya_sama/Dcd aya_sama/DesignLib/SYN/cd..
+   309	12:32	cp /#+1736937142
+   310	12:33	cd aya_sama/
+   311	12:42	LEC -LP6XL
+   312	12:43	LEC -LPGXL
+   313	8:54	7176
+   314	8:54	vi syn.tcl_riad
+   315	8:54	make | grep test
+   316	8:54	./simv - gui
+   317	8:54	cd /users/diglabN/yanir_rom/DesignLib/VER
+   318	8:54	cd /users/diglabN/yanir_rom/DesignLib/VER/cd /#+1734514207
+   319	8:54	create_clock Icreate_clock I39/CIN -name ccreate_clock Icreate_clock I39/CIN -name clk -period 6 -wav#+173434477#+create_cloccreate_clock I39/CIN -name clcreate_clock Icreate_clock I39/CIN -name ccreate_clock Icreate_clock I39/CIN -name clk -period 6 -wav#+173434466#+create_cloccreate_clock I39/CIN -name clk -period 6 -wav#+1734344672#create_clockcreate_clock I39#+1734504099
+   320	8:54	create_clock I39/CIN -name clk -period 6 -create_clock I39#+1734503537
+   321	8:54	cd /users/diglabN/student1_student2$ cd /ucd /users/diglabN/student1_st#+1734418660
+   322	8:54	CD /users/diglabN/student1_student2/DesignCD /users/di#+1734418614
+   323	8:54	create_clock create_clock I39/CIN -name clcreate_clock create_clock I39#+1734418599
+   324	8:54	diff Weights.sv_mm Weights.sv_riad
+   325	8:54	cp ~diglab4/hi-hi/DesignLib/SIM/RTL/Weightcp ~diglab4/hi-h#+1733991190
+   326	8:54	cd /users/diglab2/shai_sean/DesignLib/innocd /#+1733218977
+   327	8:54	cp ~diglab4/hi-hi/DesignLib/SIM/RTcp Weights.sv_riad Weights.sv##+1733136446ccp Weights.sv_shadi Weights.s#+#+173320750cp\rm -rvf .mozilla/
+   328	8:54	cp ~diglab4/hi-hi/DesignLib/SIM/RTL/NeuralNetCcp ~diglab4/hi-hi/DesignLib/S#+1733136242
+   329	8:54	cp ~diglab4/hi-hi/DesignLib/SIM/RTL/Necp ~diglab4/hi-hi/DesignLib/S#+1733136222
+   330	8:54	cp ~diglab4/hi-hi/DesignLib/SIM/RTL/cp ~diglab4/hi-hi/DesignLib/S#+1733136198
+   331	8:54	cd < si
+   332	8:54	shadi_naeel/
+   333	8:54	-cm_cond allops+anywidth+event -cm_noconst vcs -h.vcs -#+173#+173312.vcs-mk_en#+1732011437
+   334	8:54	cd /users/diglab2-cm_cond allops+anywidth+even#+1732011392
+   335	8:54	cd /users/diglab2cd /users/diglab2/shai_sean/D#+1732011054
+   336	8:54	cd /users/diglab2make | tee tst1044.txt
+   337	8:54	cd /users/diglabN/shai_se#+1731999335
+   338	8:54	ce/2022-23/RHELx86/CONFRML_22.1cd /users/diglabN/shai_sean/D#+1731998555
+   339	8:54	vi innovus.log2
+   340	8:54	kill -9 8590
+   341	10:43	cd D
+   342	10:43	CD
+   343	11:18	cd Scd SIM
+   344	12:04	cp ~diglab4/RTL/Pooling.sv .
+   345	12:09	snapsh
+   346	12:09	xsnapshot
+   347	12:25	cp ~diglab4/RTL/FCNeuron.sv .
+   348	12:26	diff FCNeuron.sv FCNeuron.sv_old
+   349	12:28	cp ~diglab4/RTL/FCNeuron_test.sv .
+   350	12:29	diff FCNeuron_test.sv FCNeuron_test.sv_old
+   351	12:59	\\
+   352	9:20	aya_sama
+   353	9:22	cd aya_sama
+   354	9:22	dilab
+   355	9:22	diglab4
+   356	9:43	NeuralNet
+   357	9:46	NeuralNet_syn
+   358	9:46	top io
+   359	9:46	innovus.logv
+   360	9:46	innovus.log
+   361	10:39	cd optDesign -preCTS
+   362	10:40	optDesign
+   363	8:44	oowrite maher_adi_BE.odt &
+   364	10:55	Lec -LPGXL
+   365	11:00	cd maher_adi/
+   366	11:01	lec -LPGXL
+   367	13:41	cd shai_sean/
+   368	12:23	oowrite dan_neta_Sim.odt &
+   369	9:11	lss
+   370	9:11	; s
+   371	9:11	cp Weights_test.sv Weights_test_old.sv
+   372	9:59	\327\221\327\244
+   373	10:00	cp CNeuron.sv CNeuron_old.sv
+   374	10:01	cp CNeuron_test.sv CNeuron_test_old.sv
+   375	10:40	cp Pooling.sv Pooling_old.sv
+   376	10:41	cp Pooling_test.sv Pooling_test_old.sv
+   377	11:15	cp Pooling_test.sv Pooling_test.sv_old2
+   378	11:15	cp ~diglab4/riad/DesignLib/SIM/RTL/Pooling_test.sv .
+   379	11:21	cp ~diglab4/riad-firstrun-7032024/DesignLib/SIM/RTL/Pooling .
+   380	11:21	cp ~diglab4/riad-firstrun-7032024/DesignLib/SIM/RTL/Pooling* .
+   381	11:22	cp ~riad/hi-hi/DesignLib/SIM/RTL/Pooling* .
+   382	11:26	diff Pooling_test.sv Pooling_test.sv_old
+   383	11:27	diff Pooling_test.sv Pooling_test.sv_old2
+   384	11:29	vi Pooling_test.sv_old2
+   385	11:46	cd SIM/RTL
+   386	11:47	cp FCNeuron.sv FCNeuron_OLD.sv
+   387	11:47	cp FCNeuron_test.sv FCNeuron_test_OLD.sv
+   388	11:59	cp NeuralNetCont.sv NeuralNetCont_old.sv
+   389	11:59	cp NeuralNetCont_test.sv NeuralNetCont_test_old.sv
+   390	12:09	cp NeuralNet.sv NeuralNet_old.sv
+   391	12:10	cp NeuralNet_test.sv NeuralNet_test_old.sv
+   392	8:53	oowrite noya_harel/noya_harel_Sim.odt
+   393	8:55	cd ./noya_harel/DesignLib/SIM/
+   394	8:57	ll RTL/
+   395	13:25	vi NeuralNet.sv
+   396	13:27	diff NeuralNet.sv ~riad/hi-hi/DesignLib/SIM/RTL/NeuralNet.sv
+   397	13:28	cp NeuralNet_test.sv NeuralNet_test.sv_riad
+   398	13:29	cp NeuralNet_test.sv_old NeuralNet_test.sv
+   399	13:29	diff Pooling.sv ~riad/hi-hi/DesignLib/SIM/RTL/Pooling.sv
+   400	13:32	diff FCNeuron.sv ~riad/hi-hi/DesignLib/SIM/RTL/FCNeuron.sv
+   401	13:41	quit
+   402	13:41	exit ( )
+   403	13:42	cd noya_harel/DesignLib/SIM/RTL/
+   404	13:42	gvim Pooling.sv_old
+   405	13:43	gvim FCNeuron.sv_old
+   406	13:44	move FCNeuron.sv_old FCNeuron.sv
+   407	13:44	gvim FCNeuron.sv
+   408	13:46	cp Pooling.sv Pooling.sv_Riad
+   409	13:48	less Pooling.sv_Riad
+   410	13:50	less FCNeuron.sv_old*
+   411	13:51	:q
+   412	13:51	less FCNeuron.sv_old
+   413	13:51	rm FCNeuron.sv_old
+   414	13:52	less NeuralNet_test.sv
+   415	13:53	kill -9 13612
+   416	13:55	less Pooling.sv
+   417	13:58	less CNeuron.sv
+   418	13:58	less CNeuron_test.sv
+   419	13:59	less FCNeuron.sv
+   420	13:59	less FCNeuron_test.sv
+   421	14:00	less NeuralNet.sv
+   422	14:02	grep -iR "riad" .
+   423	14:08	less ../../../noya_harel_Ver.odt
+   424	14:08	gvim ../../../noya_harel_Ver.odt
+   425	8:31	oowrite dan_neta_v
+   426	8:31	oowrite dan_neta_Ver.odt
+   427	8:32	oowrite dan_neta_Ver.odt &
+   428	8:35	lll
+   429	8:35	cd De
+   430	8:44	nedit NeuralNet_driver.sv NeuralNet_test_tb.sv &
+   431	9:28	n NeuralNet_agent.sv
+   432	9:29	nedit NeuralNet_agent.sv
+   433	9:29	nedit NeuralNet_Ref.sv NeuralNet_env.sv NeuralNet_if.sv NeuralNet_test.sv &
+   434	9:30	cd EX1/
+   435	9:56	nedit NeuralNet_driver.sv &
+   436	9:57	nedit NeuralNet_driver.sv NeuralNet_sequencer.sv &
+   437	10:28	nedit NeuralNet_test_tb.sv &
+   438	10:39	\327\232\327\232
+   439	10:44	-
+   440	10:51	nedit NeuralNet_sequencer.sv
+   441	10:53	nedit NeuralNet_sequencer.sv &
+   442	11:16	nedit constraint &
+   443	11:27	nedit NeuralNet_test_tb.sv NeuralNet_driver.sv &
+   444	11:38	LL
+   445	11:41	vsc -help
+   446	11:47	nedit Makefile
+   447	11:52	firefox dashboard.html &
+   448	12:04	jobs -l
+   449	9:32	cd dan_neta/
+   450	11:23	evince dan_neta_Ver.pdf
+   451	13:50	alNet_sequencer.sv
+   452	8:21	su ~diglab1
+   453	8:22	su diglab1
+   454	8:57	ls ../
+   455	8:57	ls ../../SIM/
+   456	9:22	cd utils/DesignLib/VER/EX1
+   457	9:23	less NeuralNet_test_tb.sv
+   458	9:24	less NeuralNet_driver.sv
+   459	9:29	ll ~riad/hi-hi/DesignLib/SIM/GOLD_RTL/
+   460	9:43	cd noya_harel/DesignLib/VER/EX1/
+   461	9:56	make | grep InputImage | wc
+   462	10:07	cd ../EX2/
+   463	10:07	cd EX2/
+   464	10:50	gvim ~riad/hi-hi/ver/VER_Tests_Ex2/NeuralNet_sequencer.sv
+   465	11:00	bg 1
+   466	11:08	cd ../EX3/
+   467	11:48	cd ../EX4/
+   468	11:49	vcs -help | less
+   469	12:00	urg -dir coverage.vdb/
+   470	12:01	firefox urgReport/dashboard.html
+   471	8:43	mk_env yair_maxim
+   472	8:43	cd ../yair_maxim/
+   473	8:43	oowrite yair_maxim_Sim.odt &
+   474	9:15	run_sim Weights_test
+   475	11:33	cp ~riad/hi-hi/DesignLib/SIM/RTL/NeuralNet.sv .
+   476	11:37	cp ~riad/hi-hi/DesignLib/SIM/RTL/CNeuron.sv .
+   477	11:42	diff Pooling.sv Pooling.sv_old
+   478	10:17	cd yara_moataz/
+   479	10:17	vi dft.tcl
+   480	8:41	cd /users/diglab2/
+   481	8:42	cd noya_harel/Decd noya_harel#+1747203789
+   482	10:46	/users/diglab2/m/users/diglab2/mariam_amee#+1747208911
+   483	10:48	pwd pwd
+   484	10:48	/users/diglab2/m/users/diglab2/mariam_ameen/DesigmLib/VER/Ecd #+1747208969
+   485	13:37	$ 9##+1747823880evince /eda/cadeevince /eda/cadence/2022-23/RHELx86/CONFRML_22.10.200/doc/Confoevince /eda/cadence/2022-23/RHELx86/CONFRML_22.10.200/doc/Conformal_evince /eda/cadence/2022-23/RHELx86/CONFRML_22.10.200/doc/Conformal_User.pcd #+1748412620
+   486	8:39	cd yair_maxim/
+   487	8:39	oowrite yair_maxim_BE.odt &
+   488	10:07	cd yair_maxim/DesignLib/SYN/LEC
+   489	10:07	cd yair_maxim/DesignLib/LEC
+   490	10:10	design vision
+   491	10:13	cd yair_maxim/DesignLib/LEC/
+   492	8:24	mk_env ahmad_khalid
+   493	8:24	cd ../ahmad_khalid/
+   494	8:48	oowrite ahmad_khalid_Sim.odt &
+   495	9:01	ls ~diglab2/Downloads/Weights_test.sv
+   496	9:02	cp ~diglab2/Downloads/Weights_test.sv .
+   497	9:04	ls ~diglab2/
+   498	9:05	cp ~diglab2/Downloads/Weights.sv .
+   499	9:07	cp ~diglab2/Downloads/Pooling_test.sv .
+   500	9:08	cp ~diglab2/Downloads/NeuralNetCont.sv .
+   501	9:08	cp ~diglab2/Downloads/NeuralNetCont_test.sv .
+   502	9:09	cp ~diglab2/Downloads/FCNeuron.sv .
+   503	9:10	cp ~diglab2/Downloads/FCNeuron_test.sv .
+   504	9:10	cp ~diglab2/Downloads/NeuralNet.sv .
+   505	9:10	cp ~diglab2/Downloads/NeuralNet_test.sv .
+   506	9:29	vi ~diglab4/riad/DesignLib/SIM/RTL/Weights.sv
+   507	10:01	cp Weights_test.sv Weights_test.sv_old
+   508	10:01	cp ~diglab4/riad/DesignLib/SIM/RTL/Weights_test.sv .
+   509	10:20	CD ..
+   510	10:29	vi ~diglab4/riad/DesignLib/SIM/RTL/CNeuron.sv
+   511	10:30	cd ../start_euclide
+   512	10:36	vi CNeuron.sv
+   513	10:52	cp ~diglab2/Downloads/CNeuron_test.sv .
+   514	11:29	cp ~diglab2/Downloads/CNeuron.sv .
+   515	11:48	ls -l poo*
+   516	11:48	ls -l Pooling*
+   517	11:53	vi ~diglab4/riad/DesignLib/SIM/RTL/Pooling.sv
+   518	11:54	cp ~diglab4/riad/DesignLib/SIM/RTL/Pooling.sv .
+   519	11:56	cp Pooling.sv Pooling.sv_riad
+   520	12:03	vi Pooling_test.sv
+   521	12:03	diff Pooling.sv Pooling.sv_riad
+   522	12:08	vi Pooling.sv_riad
+   523	12:21	cp ~diglab2/Downloads/Pooling.sv .
+   524	12:28	cp Pooling.sv_riad Pooling.sv
+   525	12:28	\327\232\327\232 -\327\232
+   526	12:28	ll -l
+   527	12:54	vi ~diglab4/riad/DesignLib/SIM/RTL/FCNeuron.sv
+   528	12:57	cd RTL/FCNeuron.sv
+   529	12:57	vi FCNeuron.sv
+   530	13:03	cp ~diglab4/riad/DesignLib/SIM/RTL/FCNeuron.sv .
+   531	13:05	cp ~diglab4/riad/DesignLib/SIM/RTL/FCNeuron_test.sv .
+   532	13:21	cp NeuralNetCont.sv NeuralNetCont.sv_old
+   533	13:22	cp ~diglab4/riad/DesignLib/SIM/RTL/NeuralNetCont.sv .
+   534	13:22	cp NeuralNet.sv NeuralNet.sv_old
+   535	13:22	cp ~diglab4/riad/DesignLib/SIM/RTL/NeuralNet.sv .
+   536	13:25	cp NeuralNetCont_test.sv NeuralNetCont_test.sv_old
+   537	13:26	cp ~diglab4/riad/DesignLib/SIM/RTL/NeuralNet_test.sv .
+   538	13:26	cp ~diglab4/riad/DesignLib/SIM/RTL/NeuralNetCont_test.sv .
+   539	13:41	cp ls *.sv
+   540	13:41	cp CNeuron.sv CNeuron.sv_old
+   541	13:43	ls *old
+   542	13:44	cp ~diglab4/riad/DesignLib/SIM/RTL/*.sv .
+   543	18:46	rm .vnc/passwd
+   544	8:24	ks
+   545	8:26	mk_env mohamd_ahmad
+   546	9:18	module Weights_testlog#+1750745893
+   547	9:18	logic [31:0] H1,H0 ;
+   548	9:18	logic [31:0] WA,WB ;
+   549	9:18	Weights I_Weights ( .* ) ;
+   550	9:18	clk = 1'b0 ;
+   551	9:18	//Set the rst value
+   552	9:18	//Set values of : rst, LoadWeights, RotateWeights
+   553	9:18	repeat ( 10 ) @ ( negedge clk ) ;
+   554	9:18	//Set new values of: LoadWeights, RotateWeights
+   555	9:18	initial
+   556	9:18	begin
+   557	9:18	@ ( negedge clk ) ;
+   558	9:18	InData = 32'h00000001 ; 
+   559	9:18	//Set 9 additional values of InData, each at a new negedge
+   560	12:13	\226\327\241\327\251\327\251\327\251\327\251
+   561	12:20	\327\221
+   562	12:23	\327\244'
+   563	12:23	cd mohamd_ahmad/
+   564	12:24	cd mohamd_ahmad_Sim.odt
+   565	12:33	cd .vnb
+   566	12:33	cd .vnc
+   567	12:33	more vlsi-ria68:9.pid
+   568	12:34	kill -9 23488
+   569	12:36	vncserver -geometry 1920x1080
+   570	12:44	ksnapshpt &
+   571	8:26	mk_env omar_mohanad
+   572	8:26	sy diglab3
+   573	8:26	su diglab3
+   574	8:49	oowrite ahmad_khalid_Ver.odt &
+   575	8:54	make | grep | nput | mage
+   576	9:52	cd /users/diglabN/student1_student2/DesignLib/VER/EX2
+   577	11:18	cd..
+   578	8:37	oowrite hiba_lana_Ver.odt &
+   579	11:07	cd hiba_lana
+   580	11:08	cd DesignLib
+   581	11:09	cat NeuralNet_sequencer.sv
+   582	11:50	.vcs help
+   583	11:56	\327\246\327\251\327\234\327\247
+   584	9:23	rm -rf *.shm
+   585	9:27	ls -l asel_ihab/
+   586	9:28	cd asel_ihab/
+   587	9:28	chmod +766 *
+   588	10:02	ls ~diglab3/asel_ihab/
+   589	10:03	rm -rf asel_ihab/
+   590	10:03	whoami
+   591	10:03	su
+   592	9:09	cd ahmad_khalid/
+   593	9:10	oowrite ahmad_khalid_BE.odt &
+   594	9:11	cd DesignLib/SYN/
+   595	9:12	vi syn.tcl
+   596	10:17	insert_dft
+   597	10:51	cd ../../LEC/
+   598	10:59	cd /users/diglab2/ahmad_khalid/DesignLib/Levi#+1751531381
+   599	11:31	cd../innovus/
+   600	11:31	cd../innovus
+   601	11:32	cd/innovus
+   602	11:33	cd ../innovus
+   603	11:38	cp NeuralNet_syn.v ../innovus/
+   604	11:39	cd ../innovus/
+   605	11:39	vi NeuralNet_syn.v
+   606	11:39	vi gentop.pl
+   607	11:40	vi top.io
+   608	8:30	cd hiba_lana/
+   609	8:30	oowrite hiba_lana_BE.odt &
+   610	9:38	LS
+   611	9:47	rm crte_000023635.txt
+   612	9:48	rm Synopsys_stack_trace_23635.txt
+   613	9:48	ls WORK/
+   614	9:48	rm -rf WORK/
+   615	9:48	mkdir WORK
+   616	10:19	cd /users/diglab2/hiba_lana/DesignLib/LEC
+   617	10:35	cd innovus
+   618	13:38	cd mohamd_ahmad/DesignLib/SYN/
+   619	13:44	design_vision syn.tcl
+   620	13:47	syn.tcl design_vision
+   621	15:06	cd /users/diglab2/mohamd_ahmad//DesignLib/LEC
+   622	8:53	mk_env rajad_taimor
+   623	9:08	oowrite rajad_taimor_sim.odt &
+   624	9:09	oowrite rajad_taimor_Sim.odt
+   625	9:09	oowrite rajad_taimor_Sim.odt &
+   626	9:10	claer
+   627	9:11	cwd
+   628	9:36	kill -9 30449
+   629	8:08	mk_env wa_ma
+   630	8:47	oowrite wa_ma_Sim.odt &
+   631	9:13	cat Weights.sv
+   632	9:57	cat weights_test.sv
+   633	9:57	car Weights_test.sv
+   634	9:58	cat Weights_test.sv
+   635	9:34	\327\232\327\223
+   636	10:37	cd yoav_yehshua/DesignLib/SIM/RTL/
+   637	10:51	ru
+   638	11:47	56973561
+   639	9:15	cd DesignLib/SIM
+   640	9:16	ps
+   641	9:20	rm .*
+   642	9:21	bg
+   643	9:22	clwear
+   644	9:24	run_sin Weights
+   645	11:25	su diglab4
+   646	8:26	cd yoav_yehshua/
+   647	8:28	oowrite yoav_yehshua_Ver.odt &
+   648	8:44	rm core.28098 core.29396
+   649	8:45	rm -rf csrc/ simv.daidir/
+   650	8:45	rm vc_hdrs.h verdi_config_file
+   651	8:49	rm -rf csrc/ simv.daidir/ vc_hdrs.h verdi_config_file
+   652	9:50	cd ./../EX2
+   653	10:21	vi constraint
+   654	10:23	cp ~riad/hi-hi/DesignLib/VER/EX3/NeuralNet_driver.sv NeuralNet_driver.sv_riad
+   655	10:23	vi NeuralNet_driver.sv_riad
+   656	10:24	rm NeuralNet_driver.sv_riad
+   657	11:10	cd ../EX4
+   658	11:30	cd .cache/
+   659	11:31	cd .mozilla/
+   660	9:07	ls -la
+   661	9:07	cd VER/EX1
+   662	9:14	more NeuralNet_driver.sv
+   663	9:17	/simv -gui
+   664	9:18	NeuralNet_driver.sv /simv -gui
+   665	9:18	./sim -gui
+   666	9:29	gedit NeuralNet_driver.sv
+   667	9:39	gedit NeuralNet_env.sv &
+   668	9:55	cd ../EX2
+   669	10:29	gedit NeuralNet_test_tb.sv
+   670	10:36	make > output.txt
+   671	10:37	cp ./output.txt ../../../photos-verification/
+   672	10:38	gedit NeuralNet_sequencer.sv &
+   673	11:08	gedit constraint &
+   674	11:14	gedit NeuralNet_test_tb.sv &
+   675	11:14	gedit NeuralNet_test.sv &
+   676	11:15	gedit NeuralNet_driver.sv &
+   677	11:15	gedit NeuralNet_ref.sv &
+   678	11:15	gedit NeuralNet_Ref.sv &
+   679	11:20	gedit Makefile &
+   680	11:39	urg -help
+   681	11:40	cd urgReport/
+   682	10:45	cd wa_ma/
+   683	10:46	cat scandef
+   684	11:08	cd LEc
+   685	12:53	firefox
+   686	9:53	cd yoav_yehshua/DesignLib/LEC/
+   687	9:53	lsl#+1758178423
+   688	10:17	cd rajad_taimor/
+   689	10:18	oowrite rajad_taimor_BE.odt &
+   690	10:33	cd rajad_taimor/DesignLib/SYN/
+   691	10:33	gedit syn.tcl
+   692	10:42	mkdir outputPhotos
+   693	10:47	cd S
+   694	10:55	gedit dft.tcl
+   695	11:04	cd DFT/
+   696	11:05	gedit scandef
+   697	11:09	man touch
+   698	11:10	man cd
+   699	11:13	logic clk, rst, LoadWeights, RotateWeights ;
+   700	11:13	cd /users/diglab2/mariam_ameen/DesignLib/innovus
+   701	11:13	cd /users/diglab2/mariam_ameen/DesignLib/LEC
+   702	11:13	cd /users/diaglab2/mariam_ameen/DesignLib/Lcd #+1747822221
+   703	11:13	cd /users/diglab2/mariam_ameen/DesignLib/Scd #+1747821715
+   704	11:13	cd /users/diglab2/mariam_ameen/DesignLib/VER/Ecd #+1747812093
+   705	11:13	cd /users/diglab2/mariam_ameen/DesignLib/VER/Ecd #+1747640348
+   706	11:13	cd /users/diglab2/mariam_ameen/DesignLib/VER/Ecd #+1747635234
+   707	11:13	cd /users/diglabN/mariam_ameen/DesignLib/VER/Ecd #+1747635230
+   708	11:13	cd/users/diglab2/mariam_amecd #+1747635220
+   709	11:13	cd/users/diglab2/mariam_ameen/DesginLib/VER/Ecd/#+1747635172
+   710	11:13	cd r#+17#+1747635chrocd/#+1747635163
+   711	11:13	/bin/rm -r WS
+   712	11:13	owd
+   713	11:13	cd mariam_ameecd #+1747208985
+   714	11:13	cd DesignLib/VER/Emak#+1747211079
+   715	11:13	make ./simv -gcd #+1747214546
+   716	11:13	cd DesignLib/VER/Ecd #+1747214586
+   717	11:13	cd ~/mariam_ameen/DesignLib/VER/E$ m#+1747215583
+   718	11:13	$ make | grep InputImaoow#+1747287626
+   719	11:13	oowrite yair_maxim_Ver.odtcd #+1747287677
+   720	11:13	cd DesignLib/VER/EXchr#+17#+1747635chrocd/#+1747635163
+   721	11:13	cd ../..
+   722	11:18	clea
+   723	11:22	cd rajad_taimor/DesignLib/LEC/
+   724	11:30	gedit dofile
+   725	11:37	lcear
+   726	11:39	gedit NeuralNet.sdc
+   727	11:53	cd rajad_taimor/DesignLib/
+   728	11:55	gedit innovus.cmd
+   729	12:06	cd timingReports/
+   730	8:35	mk_env asaf_danel
+   731	8:35	cd ../asaf_danel/
+   732	8:36	oowrite asaf_danel_Sim.odt &
+   733	8:48	run_sim < design >
+   734	8:50	run sim Weights
+   735	11:51	cat run_Top
+   736	8:39	firefox &
+   737	8:49	cd Downloads/
+   738	8:52	ls *.sv
+   739	8:53	ls *test*
+   740	8:53	cp /users/diglab2/Downloads/*.sv .
+   741	8:54	ls -l *sv
+   742	8:57	cd -
+   743	8:58	cd /users/diglab2/idan_yael/
+   744	9:17	cd WS/
+   745	12:13	cd /idan_yael/DesignLib/SIM/RTL
+   746	8:23	mk_env noor_sally
+   747	8:23	cd ../noor_sally/
+   748	8:24	oowrite noor_sally_Sim.odt &
+   749	8:31	vi Weights.sv
+   750	8:51	end
+   751	8:51	initial begin
+   752	8:51	always begin
+   753	8:51	logic [31:0] InData ;
+   754	8:51	module CNeuron_test ;
+   755	8:51	logic clk ;
+   756	8:51	logic LoadWeights ;
+   757	8:51	logic [7:0] ConvResult ;
+   758	8:51	logic [31:0] H ;
+   759	8:51	CNeuron I_CNeuron (
+   760	8:51	.clk ( clk ) ,
+   761	8:51	.LoadWeights ( LoadWeights ) ,
+   762	8:51	.H ( H ) ,
+   763	8:51	.InData ( InData ) ,
+   764	8:51	.ConvResult ( ConvResult )
+   765	8:51	) ;
+   766	8:51	clk = 1'b0;
+   767	8:51	LoadWeights = 1'b0;
+   768	8:51	H = 32'h01ffff01;
+   769	8:51	@ ( negedge clk ) ; H = 32'hfe0202fe;
+   770	8:51	InData = {8'h01, 8'hff, 8'hff, 8'h01} ;
+   771	8:51	@ ( negedge clk ) ; InData = {8'hff, 8'h01, 8'h01, 8'hff} ;
+   772	8:51	@ ( negedge clk ) ; InData = {8'h01, 8'h01, 8'h01, 8'h01} ;
+   773	8:51	@ ( negedge clk ) ; InData = {8'hff, 8'hff, 8'hff, 8'hff} ;
+   774	8:51	endmodule
+   775	8:54	./
+   776	8:54	../
+   777	8:54	cd ./
+   778	8:55	start_ecluide
+   779	9:12	run_sim weights
+   780	9:31	cp Weights_test.sv Weights_test.sv1
+   781	9:32	vi Weights_test.sv
+   782	11:32	cp FCNeuron_test.sv FCNeuron_test.sv_old
+   783	11:34	cp FCNeuron.sv_old FCNeuron.sv
+   784	11:35	cp ~riad/hi-hi/DesignLib/SIM/RTL/FCNeuron_test.sv .
+   785	11:36	diff FCNeuron_test.sv_old FCNeuron_test.sv
+   786	12:51	cd asaf_danel/DesignLib/VER/EX4/
+   787	13:49	cd utils
+   788	13:49	mk_env adam_yoav
+   789	14:01	pws
+   790	14:06	cd /users/diglabN/adam_yoav/DesignLib/SIM
+   791	14:06	cd DesignLib/SIM/
+   792	14:52	cs
+   793	14:52	cds
+   794	14:58	cd /users/diglabN/adam_yoav/DesignLib/SIM/RTL
+   795	15:08	more Weights_test.sv
+   796	15:23	start_sim Weights
+   797	9:01	$ start_euclide
+   798	9:02	$ oowrite adam_yoav_sim.odt &
+   799	9:06	cd adam_yoav/
+   800	9:07	rm -rf WS/
+   801	9:07	mkdir WS
+   802	9:07	start_euclide &
+   803	9:15	run_sim Weights.sv &
+   804	9:15	run_sim Weights &
+   805	9:28	cd WS
+   806	9:28	rm -rf .metadata
+   807	9:30	rm -rf *.sv
+   808	9:31	rm -rf WS
+   809	9:32	cd RTL/
+   810	9:33	nedit &
+   811	9:34	gedit ./Weights.sv &
+   812	9:37	mk_env yoav_adam
+   813	9:38	cp ~/Downloads/temp/* .
+   814	9:38	ls ls
+   815	10:04	../start_euclide &
+   816	10:33	ksnapshot
+   817	10:39	Ksnapshot &
+   818	10:46	run_sim FCNeuron
+   819	11:03	run_sim NeuralNet
+   820	11:07	ssh -X 132.68.59.67
+   821	11:07	cd yoav_adam/DesignLib/SIM/RTL/
+   822	11:09	ssh -X 132.68.59h
+   823	11:09	h
+   824	11:09	run_sim NeuralNetCont
+   825	11:12	more run_Top
+   826	11:13	touch *.sv
+   827	11:13	xmvlog -sv -nowarn DLCPTH -nocopyright -work work CNeuron.sv
+   828	11:13	xmvlog -sv -nowarn DLCPTH -nocopyright -work work FCNeuron.sv
+   829	11:13	xmvlog -sv -nowarn DLCPTH -nocopyright -work work Pooling.sv
+   830	11:13	xmvlog -sv -nowarn DLCPTH -nocopyright -work work Weights.sv
+   831	11:13	xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNetCont.sv
+   832	11:13	xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNet.sv
+   833	11:14	xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNet_test.sv
+   834	11:14	xmelab -access +rwc NeuralNet_test
+   835	11:16	cd work/
+   836	11:16	ls -ls
+   837	11:16	ls -als
+   838	11:16	rm -rf .*
+   839	11:54	run_top
+   840	12:12	kill %1
+   841	12:12	kill %9
+   842	12:13	kill %8
+   843	12:23	xkill
+   844	12:23	kill %7
+   845	12:23	jobs
+   846	12:38	more ~riad/hi-hi/DesignLib/SIM/RTL/Pooling.sv
+   847	13:04	cd DesignLib/SIM/RTL/
+   848	13:05	cp NeuralNet_test.sv NeuralNet_test.sv_old
+   849	13:05	cp ~riad/hi-hi/DesignLib/SIM/RTL/NeuralNet_test.sv .
+   850	13:07	ls *sv
+   851	13:08	cp Weights.sv Weights.sv_old
+   852	13:09	cp ~riad/hi-hi/DesignLib/SIM/RTL/Weights.sv .
+   853	13:10	cp Pooling.sv Pooling.sv_old
+   854	13:10	cp FCNeuron.sv FCNeuron.sv_old
+   855	13:10	cp ~riad/hi-hi/DesignLib/SIM/RTL/Pooling.sv .
+   856	13:10	cp ~riad/hi-hi/DesignLib/SIM/RTL/FCNeuron.sv .
+   857	13:12	cp Pooling.sv Pooling.sv_new
+   858	13:12	cp Pooling.sv_old Pooling.sv
+   859	13:14	diff Pooling.sv_new Pooling.sv_old
+   860	13:16	vi Pooling.sv
+   861	13:16	run_Top
+   862	8:27	cd idan_yael/
+   863	8:27	oowrite idan_yael_Ver.odt &
+   864	8:40	/simv-gui
+   865	8:42	knapshot
+   866	9:45	gvim NeuralNet_test_tb.sv
+   867	9:53	gvim NeuralNet_sequencer.sv
+   868	9:57	gvim NeuralNet_sequencer.sv_riad
+   869	10:11	gvim constraint
+   870	10:17	./simv -gui &
+   871	10:20	gvim NeuralNet_driver.sv
+   872	10:31	gvim Makefile
+   873	10:39	cp Makefile Makefile_old
+   874	10:39	cp ~riad/hi-hi/DesignLib/VER/EX4/Makefile .
+   875	10:40	cp Makefile Makefile_riad
+   876	10:41	mak
+   877	10:42	cp Makefile_riad Makefile
+   878	10:47	diff Makefile Makefile_old
+   879	10:48	vi Makefile
+   880	10:48	vi Makefile_old
+   881	10:48	ls Makefile*
+   882	10:48	cp Makefile_old Makefile
+   883	8:29	clear
+   884	8:34	exit
+   885	9:05	cd users
+   886	9:05	.cd users
+   887	9:06	cd yoav_adam
+   888	9:06	cd SYN/
+   889	9:08	SYN/
+   890	9:09	cd SYN
+   891	9:16	compile
+   892	9:18	design_vision &
+   893	11:47	LEC
+   894	11:48	LEC/
+   895	11:48	cd LEC/
+   896	9:29	cd /users/diglab2/idan_yael/DesignLib/SYN
+   897	9:29	cd DFT
+   898	9:30	write_scan_def -output scandef
+   899	9:33	vi scandef
+   900	9:36	- man set_scan_configuration
+   901	9:39	cd /users/diglab2/idan_yael/DesignLib/SYN/DFT
+   902	9:39	man set_scan_configuration
+   903	9:41	cd LEC
+   904	9:45	ECOGXL
+   905	9:59	cd /users/diglab2/idan_yael/DesignLib/
+   906	10:01	gvim NeuralNet.sdc
+   907	10:02	innovous
+   908	10:02	ll
+   909	8:35	oowrite noor_sally_Ver.odt &
+   910	8:35	rm w*
+   911	8:36	rm sim11.jpg
+   912	8:36	cd VER
+   913	8:36	cd EX1
+   914	8:49	cd ../../SIM/RTL/
+   915	8:50	vi NeuralNetCont.sv
+   916	8:50	ls -l
+   917	8:51	cp ~riad/hi-hi/DesignLib/SIM/RTL/NeuralNetCont* .
+   918	8:52	cd ../../VER/EX1
+   919	10:20	cd EX3
+   920	10:21	PWD
+   921	10:25	ls NeuralNet_sequencer.sv*
+   922	10:25	cp NeuralNet_sequencer.sv NeuralNet_sequencer.sv_old
+   923	10:26	cp NeuralNet_sequencer.sv_org NeuralNet_sequencer.sv
+   924	11:01	cd noor_sally/DesignLib/VER/EX3
+   925	11:01	rm ucli.key vc_hdrs.h
+   926	11:05	cd noor_sally/
+   927	11:06	cd VER/
+   928	11:06	cd EX3/
+   929	11:24	cd ../
+   930	11:27	.vcs -help
+   931	11:27	.vcs-help
+   932	11:28	vcs-help
+   933	8:27	ls -ltr
+   934	8:27	cd asaf_danel/
+   935	10:19	design_vision
+   936	10:23	lec - ECOGXL
+   937	11:43	\327\244'\327\222
+   938	11:44	cd DesignLib/VER/EX1/
+   939	11:45	cd .openoffice
+   940	11:46	cd 4
+   941	11:46	rm -rf *
+   942	11:47	oowrite yoav_adam_Ver.odt &
+   943	11:48	cd DesignLib/VER/EX1
+   944	11:53	make | grep 'Test\|Result'
+   945	12:01	\327\251
+   946	12:01	\327\222
+   947	12:01	./simv-gui
+   948	12:44	.. cl
+   949	12:48	cd EX2
+   950	13:40	cd ../EX3
+   951	13:41	vi NeuralNet_sequencer.sv_org
+   952	13:42	cp ~riad/hi-hi/DesignLib/VER/EX3/NeuralNet_sequencer.sv NeuralNet_sequencer.sv_riad
+   953	13:42	vi NeuralNet_sequencer.sv_riad
+   954	13:46	make | grep InputImag
+   955	14:23	vi NeuralNet_sequencer.sv
+   956	14:26	make | grep InputImage
+   957	14:43	make | grep Test
+   958	14:51	./simv -gui
+   959	14:57	cd EX4
+   960	14:59	vcs -help
+   961	15:02	make
+   962	15:02	urg -dir coverage.vdb
+   963	15:02	cd urgReport
+   964	15:03	firefox dashboard.html
+   965	8:43	cd yoav_adam/
+   966	8:44	cd innovus/
+   967	8:45	./gentop.pl NeuralNet_syn.v NeuralNet
+   968	8:47	innovus
+   969	9:01	innovus &
+   970	9:03	source glnets.src
+   971	9:36	?'?
+   972	9:37	optDesign -preCTS
+   973	9:38	fg
+   974	9:55	cd /users/diglab2/noor_sally/DesignLib/LEC
+   975	10:09	evince /eda/cadence/2022-23/RHELx86/CONFRML_22.10.200/doc/Conformal_User.pdf
+   976	10:14	lec -ECOGXL
+   977	8:29	cd utols
+   978	8:53	> [ diglab1@vlsi-ria85 ~/Shimshon_Yovav ]$
+   979	8:57	start_ecuilde
+   980	9:01	cd hosney_tarek/
+   981	9:01	cd DesignLib/
+   982	9:02	cd SIM
+   983	9:21	cd ..
+   984	9:21	pwd
+   985	9:21	cd SIM/
+   986	9:21	start_euclide
+   987	9:25	ls
+   988	9:25	rm -rf WS/*
+   989	9:26	rm -rf WS/.*
+   990	9:26	ls -als WS
+   991	9:26	./start_euclide &
+   992	10:18	cd RTL
+   993	10:18	run_sim Weights.sv
+   994	10:21	run_sim Weights
+   995	11:10	ksnapshot &
+   996	11:30	run_sim CNeuron
+   997	12:21	run_sim Pooling
+   998	12:30	??
+   999	8:18	cd
+  1000	8:18	cd utils/

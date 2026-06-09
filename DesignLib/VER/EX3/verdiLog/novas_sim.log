@@ -1,0 +1,457 @@
+Invoking simulator...
+
+./simv -sml=verdi +UVM_VERDI_TRACE=UVM_AWARE +fsdb+gate=off -ucli2Proc -ucli
+debImport "-i" "-simflow" "-dbdir" "./simv.daidir"
+Warning : License for product VCSRuntime_Net(725) will expire within 18 days, on: 31-dec-2025.
+If you would like to temporarily disable this message, set 
+ the VCS_LIC_EXPIRE_WARNING environment variable to the number of days
+before expiration that you want this message to start (the minimum is 0).
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12_Full64; Runtime version R-2020.12_Full64;  Dec 14 10:46 2025
+
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+  ***********       IMPORTANT RELEASE NOTES         ************
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+*Verdi* Loading libsscore_vcs202012.so
+
+FSDB Dumper for VCS, Release Verdi_R-2020.12, Linux x86_64/64bit, 11/19/2020
+(C) 1996 - 2020 by Synopsys, Inc.
+
+*Verdi* : Create FSDB file '/users/diglab2/mohsen_khaled/DesignLib/VER/EX3/inter.fsdb'
+
+*Verdi* : Enable RPC Server(22519)
+
+Waiting for Verdi design importing...
+Design is imported.
+
+srcTBInvokeSim
+Verdi>fsdbDumpvars 1 "NeuralNet_tb_top.dut"  +all +trace_process;fsdbDumpflush 
+
+*Verdi* : Begin traversing the scope (NeuralNet_tb_top.dut), layer (1).
+*Verdi* : Enable +trace_process and +all dumping.
+*Verdi* : End of traversing.
+*Verdi* : Flush all FSDB Files at 0 ns.
+
+Verdi>run
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [RSRCDB/SET] Resource 'ifs.NeuralNet_if' (type virtual interface NeuralNet_if) set by <unknown> = (virtual interface NeuralNet_if) NeuralNet_tb_top.vif : '{clk:'hx, rst:'hx, Learn:'hx, Classify:'hx, InData:'hxxxxxxxx, result:'hxx}
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [RSRCDB/SET] Resource 'ifs.NeuralNet_Ref_if' (type virtual interface NeuralNet_Ref_if) set by <unknown> = (virtual interface NeuralNet_Ref_if) NeuralNet_tb_top.vrefif : '{clk:'hx, rst:'hx, InputImage:'hxxxxxxxxxxxxxxxxxx, result:'hxx}
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.recording_detail' (type logic signed[4095:0]) read by uvm_test_top = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.recording_detail' (type int) read by uvm_test_top = null (failed lookup)
+UVM_INFO @ 0: reporter [RNTST] Running test NeuralNet_test...
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'common' (id=189) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'common' (id=189) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.build' (id=192) Scheduled from phase common
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'common.build' (id=192) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.recording_detail' (type int) read by uvm_test_top.ml_env = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.agent_ap_dut.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.agent_ap_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.agent_ap_dut.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.agent_ap_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.agent_ap_dut.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.agent_ap_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.agent_ap_ref.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.agent_ap_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.agent_ap_ref.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.agent_ap_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.agent_ap_ref.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.agent_ap_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.rsp_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.rsp_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.rsp_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.rsp_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.rsp_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.rsp_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_peek_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_peek_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_peek_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_ap.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_ap.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.analysis_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.analysis_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.analysis_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_peek_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_peek_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_peek_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_ap.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_ap.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.seq_item_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.seq_item_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.seq_item_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_seqr.seq_item_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.seq_item_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr.seq_item_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_drvr.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_drvr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_drvr.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_drvr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_drvr.seq_item_port.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_drvr.seq_item_port = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_drvr.seq_item_port.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_drvr.seq_item_port = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_drvr.seq_item_port.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_drvr.seq_item_port = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_drvr.rsp_port.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_drvr.rsp_port = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_drvr.rsp_port.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_drvr.rsp_port = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_drvr.rsp_port.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_drvr.rsp_port = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_dut.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_mon_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_dut.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_mon_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_ref.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_mon_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_ref.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_mon_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [RSRCDB/RDBYNAM] Resource 'ifs.NeuralNet_if' (type virtual interface NeuralNet_if) read by <unknown> = (virtual interface NeuralNet_if) NeuralNet_tb_top.vif : '{clk:'hx, rst:'hx, Learn:'hx, Classify:'hx, InData:'hxxxxxxxx, result:'hxx}
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [RSRCDB/RDBYNAM] Resource 'ifs.NeuralNet_Ref_if' (type virtual interface NeuralNet_Ref_if) read by <unknown> = (virtual interface NeuralNet_Ref_if) NeuralNet_tb_top.vrefif : '{clk:'hx, rst:'hx, InputImage:'hxxxxxxxxxxxxxxxxxx, result:'hxx}
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [RSRCDB/RDBYNAM] Resource 'ifs.NeuralNet_if' (type virtual interface NeuralNet_if) read by <unknown> = (virtual interface NeuralNet_if) NeuralNet_tb_top.vif : '{clk:'hx, rst:'hx, Learn:'hx, Classify:'hx, InData:'hxxxxxxxx, result:'hxx}
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_dut.mon_ap_dut.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_mon_dut.mon_ap_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_dut.mon_ap_dut.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_mon_dut.mon_ap_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_dut.mon_ap_dut.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_mon_dut.mon_ap_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [RSRCDB/RDBYNAM] Resource 'ifs.NeuralNet_Ref_if' (type virtual interface NeuralNet_Ref_if) read by <unknown> = (virtual interface NeuralNet_Ref_if) NeuralNet_tb_top.vrefif : '{clk:'hx, rst:'hx, InputImage:'hxxxxxxxxxxxxxxxxxx, result:'hxx}
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_ref.mon_ap_ref.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_mon_ref.mon_ap_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_ref.mon_ap_ref.recording_detail' (type int) read by uvm_test_top.ml_env.ml_agent.ml_mon_ref.mon_ap_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_mon_ref.mon_ap_ref.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_mon_ref.mon_ap_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.default_sequence' (type string) read by uvm_test_top.ml_env.ml_agent.ml_seqr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.count' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.max_random_count' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.max_random_depth' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_agent.ml_seqr.pound_zero_count' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_agent.ml_seqr = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.sb_export_dut.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.sb_export_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.sb_export_dut.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.sb_export_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.sb_export_dut.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.sb_export_dut = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.sb_export_ref.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.sb_export_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.sb_export_ref.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.sb_export_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.sb_export_ref.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.sb_export_ref = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.dut_fifo = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.put_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.put_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.dut_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.put_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.get_peek_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.get_peek_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.dut_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.get_peek_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.put_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.put_ap.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.dut_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.put_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.get_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.get_ap.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.dut_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.get_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.analysis_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.analysis_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.dut_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.dut_fifo.analysis_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.dut_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.ref_fifo = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.put_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.put_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.ref_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.put_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.put_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.get_peek_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.get_peek_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.ref_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.get_peek_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.put_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.put_ap.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.ref_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.put_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.put_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.get_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.get_ap.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.ref_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.get_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.get_ap = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.analysis_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.analysis_export.recording_detail' (type int) read by uvm_test_top.ml_env.ml_sb.ref_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [CFGDB/GET] Configuration 'uvm_test_top.ml_env.ml_sb.ref_fifo.analysis_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.ml_env.ml_sb.ref_fifo.analysis_export = null (failed lookup)
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'common.build' (id=192) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.connect' (id=195) Scheduled from phase common.build
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'common.connect' (id=195) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'common.connect' (id=195) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.end_of_elaboration' (id=198) Scheduled from phase common.connect
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'common.end_of_elaboration' (id=198) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'common.end_of_elaboration' (id=198) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.start_of_simulation' (id=201) Scheduled from phase common.end_of_elaboration
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'common.start_of_simulation' (id=201) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'common.start_of_simulation' (id=201) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.run' (id=204) Scheduled from phase common.start_of_simulation
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm' (id=224) Scheduled from phase common.start_of_simulation
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'common.run' (id=204) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm' (id=224) Starting phase
+UVM_INFO NeuralNet_driver.sv(28) @ 0: uvm_test_top.ml_env.ml_agent.ml_drvr [] Drive Function of Driver
+UVM_INFO NeuralNet_driver.sv(30) @ 0: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+UVM_INFO @ 0: run [OBJTN_TRC] Object uvm_test_top raised 1 objection(s): count=1  total=1
+UVM_INFO @ 0: run [OBJTN_TRC] Object uvm_top added 1 objection(s) to its total (raised from source object uvm_test_top): count=0  total=1
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm' (id=224) Completed phase
+UVM_INFO NeuralNet_sequencer.sv(24) @ 0: uvm_test_top.ml_env.ml_agent.ml_seqr@@ml_seq [] Randomize Try0
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched' (id=226) Scheduled from phase uvm
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched' (id=226) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched' (id=226) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_reset' (id=229) Scheduled from phase uvm.uvm_sched
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_reset' (id=229) Starting phase
+UVM_INFO NeuralNet_driver.sv(30) @ 0: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_reset' (id=229) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_reset' (id=229) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.reset' (id=238) Scheduled from phase uvm.uvm_sched.pre_reset
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.reset' (id=238) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.reset' (id=238) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.reset' (id=238) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_reset' (id=247) Scheduled from phase uvm.uvm_sched.reset
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_reset' (id=247) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_reset' (id=247) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_reset' (id=247) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_configure' (id=256) Scheduled from phase uvm.uvm_sched.post_reset
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_configure' (id=256) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_configure' (id=256) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_configure' (id=256) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.configure' (id=265) Scheduled from phase uvm.uvm_sched.pre_configure
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.configure' (id=265) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.configure' (id=265) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.configure' (id=265) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_configure' (id=274) Scheduled from phase uvm.uvm_sched.configure
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_configure' (id=274) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_configure' (id=274) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_configure' (id=274) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_main' (id=283) Scheduled from phase uvm.uvm_sched.post_configure
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_main' (id=283) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_main' (id=283) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_main' (id=283) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.main' (id=292) Scheduled from phase uvm.uvm_sched.pre_main
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.main' (id=292) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.main' (id=292) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.main' (id=292) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_main' (id=301) Scheduled from phase uvm.uvm_sched.main
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_main' (id=301) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_main' (id=301) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_main' (id=301) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_shutdown' (id=310) Scheduled from phase uvm.uvm_sched.post_main
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_shutdown' (id=310) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_shutdown' (id=310) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_shutdown' (id=310) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.shutdown' (id=319) Scheduled from phase uvm.uvm_sched.pre_shutdown
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.shutdown' (id=319) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.shutdown' (id=319) No objections raised, skipping phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.shutdown' (id=319) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_shutdown' (id=328) Scheduled from phase uvm.uvm_sched.shutdown
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_shutdown' (id=328) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1445) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_shutdown' (id=328) No objections raised, skipping phase
+Result_dut=  x
+Result_ref=  x
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 5: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 10: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  x
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 15: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 20: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 25: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 30: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 35: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 40: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 45: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 50: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 55: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 60: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 65: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 70: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 75: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 80: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 85: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 90: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 95: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 100: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 105: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+ml_pkt.sequencer.InputImage =01ff01ff01ff01ff01
+ml_pkt.driver.InputImage =01ff01ff01ff01ff01
+UVM_INFO NeuralNet_driver.sv(30) @ 110: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 115: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 120: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 125: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 130: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  x
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(51) @ 135: uvm_test_top.ml_env.ml_sb [compare] Test: Fail!
+UVM_INFO NeuralNet_driver.sv(30) @ 140: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 145: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+ml_pkt.sequencer.InputImage =01ffffff01ffffff01
+ml_pkt.driver.InputImage =01ffffff01ffffff01
+UVM_INFO NeuralNet_driver.sv(30) @ 150: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 155: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 160: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 165: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 170: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 175: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 180: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  8
+Result_ref=  8
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 185: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+ml_pkt.sequencer.InputImage =01ff01ff01ff01ff01
+ml_pkt.driver.InputImage =01ff01ff01ff01ff01
+UVM_INFO NeuralNet_driver.sv(30) @ 190: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=248
+Result_ref=248
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 195: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 200: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  4
+Result_ref=  4
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 205: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 210: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  4
+Result_ref=  4
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 215: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 220: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  4
+Result_ref=  4
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 225: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+ml_pkt.sequencer.InputImage =01ffffff01ffffff01
+ml_pkt.driver.InputImage =01ffffff01ffffff01
+UVM_INFO NeuralNet_driver.sv(30) @ 230: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=252
+Result_ref=252
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 235: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 240: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 245: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 250: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  8
+Result_ref=  8
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 255: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 260: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  8
+Result_ref=  8
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 265: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+ml_pkt.sequencer.InputImage =01ffffff01ffffff01
+ml_pkt.driver.InputImage =01ffffff01ffffff01
+UVM_INFO NeuralNet_driver.sv(30) @ 270: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=248
+Result_ref=248
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 275: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 280: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  4
+Result_ref=  4
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 285: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 290: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  4
+Result_ref=  4
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 295: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 300: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  4
+Result_ref=  4
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 305: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+ml_pkt.sequencer.InputImage =01ff01ff01ff01ff01
+ml_pkt.driver.InputImage =01ff01ff01ff01ff01
+UVM_INFO NeuralNet_driver.sv(30) @ 310: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=252
+Result_ref=252
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 315: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 320: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  0
+Result_ref=  0
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 325: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 330: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+Result_dut=  8
+Result_ref=  8
+UVM_INFO NeuralNet_scoreboard.sv(49) @ 335: uvm_test_top.ml_env.ml_sb [compare] Test: OK!
+UVM_INFO NeuralNet_driver.sv(30) @ 340: uvm_test_top.ml_env.ml_agent.ml_drvr [] Forever of Driver
+UVM_INFO @ 340: run [OBJTN_TRC] Object uvm_test_top dropped 1 objection(s): count=0  total=0
+UVM_INFO @ 340: run [OBJTN_TRC] Object uvm_test_top all_dropped 1 objection(s): count=0  total=0
+UVM_INFO @ 340: run [OBJTN_TRC] Object uvm_top subtracted 1 objection(s) from its total (dropped from source object uvm_test_top): count=0  total=0
+UVM_INFO @ 340: run [OBJTN_TRC] Object uvm_top subtracted 1 objection(s) from its total (all_dropped from source object uvm_test_top): count=0  total=0
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_objection.svh(1276) @ 340: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'common.run' (id=204) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_shutdown' (id=328) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 340: reporter [PH/TRC/SCHEDULED] Phase 'common.extract' (id=213) Scheduled from phase common.run
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 340: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched_end' (id=227) Scheduled from phase uvm.uvm_sched.post_shutdown
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 340: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched_end' (id=227) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched_end' (id=227) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 340: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_end' (id=225) Scheduled from phase uvm.uvm_sched_end
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 340: reporter [PH/TRC/STRT] Phase 'uvm.uvm_end' (id=225) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'uvm.uvm_end' (id=225) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 340: reporter [PH/TRC/STRT] Phase 'common.extract' (id=213) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'common.extract' (id=213) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 340: reporter [PH/TRC/SCHEDULED] Phase 'common.check' (id=216) Scheduled from phase common.extract
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 340: reporter [PH/TRC/STRT] Phase 'common.check' (id=216) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'common.check' (id=216) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 340: reporter [PH/TRC/SCHEDULED] Phase 'common.report' (id=219) Scheduled from phase common.check
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 340: reporter [PH/TRC/STRT] Phase 'common.report' (id=219) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'common.report' (id=219) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 340: reporter [PH/TRC/SCHEDULED] Phase 'common.final' (id=222) Scheduled from phase common.report
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 340: reporter [PH/TRC/STRT] Phase 'common.final' (id=222) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'common.final' (id=222) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1661) @ 340: reporter [PH/TRC/SCHEDULED] Phase 'common.common_end' (id=190) Scheduled from phase common.final
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1351) @ 340: reporter [PH/TRC/STRT] Phase 'common.common_end' (id=190) Starting phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_phase.svh(1626) @ 340: reporter [PH/TRC/DONE] Phase 'common.common_end' (id=190) Completed phase
+UVM_INFO /eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_report_server.svh(901) @ 340: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  295
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[]    38
+[CFGDB/GET]   116
+[OBJTN_TRC]     6
+[PH/TRC/DONE]    27
+[PH/TRC/SCHEDULED]    26
+[PH/TRC/SKIP]    12
+[PH/TRC/STRT]    27
+[RNTST]     1
+[RSRCDB/RDBYNAM]     4
+[RSRCDB/SET]     2
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+[compare]    34
+
+$finish called from file "/eda/synopsys/2020-21/RHELx86/VCS_2020.12/vcs/R-2020.12/etc/uvm-1.2/src/base/uvm_root.svh", line 527.
+$finish at simulation time                  340
+Simulation complete, time is 340 ns.
+uvm_root.svh, 527 :     $finish;
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 340 ns
+CPU Time:      0.160 seconds;       Data structure size:   0.5Mb
+Sun Dec 14 10:52:01 2025
+debExit

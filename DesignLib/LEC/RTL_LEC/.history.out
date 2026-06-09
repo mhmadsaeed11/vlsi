@@ -1,0 +1,100 @@
+     1	11:57	/bin/rm -r ph18/
+     2	12:41	cd /tmp/goel
+     3	12:43	vi env.globals
+     4	12:44	vi mmmc.view
+     5	12:44	ls -l
+     6	12:47	vi innovus.log1
+     7	12:47	vi top.sdc
+     8	12:47	ls ~rg34/lab2/top.sdc
+     9	12:47	ls ~rg34/lab2/innovus.top.sdc
+    10	12:47	ls ~rg34/lab2/innovus/top.sdc
+    11	12:48	vi ~rg34/lab2/innovus/top.sdc
+    12	12:48	history
+    13	12:50	fg
+    14	12:53	diff top.sdc top.sdc.org
+    15	12:53	diff -y top.sdc top.sdc.org
+    16	12:54	cat top.sdc
+    17	12:54	cat top.sdc.org
+    18	12:56	mkdir goel_innovus
+    19	12:56	mv goel goel_innovus/rg54
+    20	12:56	cd goel_innovus/
+    21	13:02	cd rg54_2/
+    22	13:06	mv top.sdc top.sdc_good
+    23	13:06	cp ../rg54/top.sdc .
+    24	13:07	cp ../rg54/top.sdc.org .
+    25	13:14	cd rg54_3
+    26	13:14	innovus
+    27	13:21	su - rg54
+    28	13:22	vi ~/readmes/*xterm*
+    29	11:32	cd RTL
+    30	11:35	grep convResult *
+    31	11:35	cd ..
+    32	11:36	cp -r RTL RTL_newnames
+    33	11:36	cd RTL_newnames
+    34	11:36	run_sin CNeuron
+    35	11:38	rm *w
+    36	11:46	ls /users/goel/NewLabExpts/Digital/RTL/CNeuron.sv
+    37	11:55	which xmsim
+    38	14:18	\327\232\327\223
+    39	14:22	vi Top*
+    40	14:27	:q
+    41	14:54	ls w*
+    42	14:54	ls W*
+    43	14:55	ls FCneuron.sv
+    44	14:58	:wq
+    45	15:03	run_sim CNeuron
+    46	15:06	vi CNeuron_test.sv
+    47	15:18	ls Pooling.sv
+    48	15:21	pwd
+    49	8:17	cd NewLabExpts/
+    50	8:17	cd Digital/
+    51	8:17	cd RTL_
+    52	8:17	cd RTL_newnames/
+    53	9:34	:1
+    54	9:41	vo NeuralNetCont.sv_3_5_23_best
+    55	9:41	vi NeuralNetCont.sv_3_5_23_best
+    56	9:41	ls *Cont*
+    57	9:42	ls *test*
+    58	9:42	cp NeuralNet_test.sv Weights_test.sv
+    59	11:16	Ru
+    60	11:57	run_sim Weights
+    61	12:22	vi FCneuron.sv
+    62	12:23	mv FCneuron.sv FCNeuron.sv
+    63	12:23	mv FCneuron_test.sv FCNeuron_test.sv
+    64	12:55	vi ../RTL/FCneuron.sv
+    65	13:20	\327\224\327\237 FCNeuron.sv
+    66	14:37	run Pooling
+    67	14:39	vi NeuralNetCont.sv
+    68	14:58	vi CNeuron.sv
+    69	15:01	vi Pooling
+    70	15:10	run_sim Pooling
+    71	15:14	ls run*
+    72	15:14	cat run_top
+    73	15:15	vi *test*
+    74	15:18	xmvlog -sv -nowarn DLCPTH -nocopyright -work work CNeuron.sv
+    75	15:18	xmvlog -sv -nowarn DLCPTH -nocopyright -work work FCNeuron.sv
+    76	15:18	xmvlog -sv -nowarn DLCPTH -nocopyright -work work Pooling.sv
+    77	15:18	xmvlog -sv -nowarn DLCPTH -nocopyright -work work Weights.sv
+    78	15:19	xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNetCont.sv
+    79	15:19	xmvlog -sv -nowarn DLCPTH -nocopyright -work work Top.sv
+    80	15:21	xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNet_test.sv
+    81	15:22	cat run_Top
+    82	15:25	vi Pooling.sv
+    83	15:25	vi Pooling.
+    84	15:25	xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNet.sv
+    85	15:26	xmelab -access +rwc NeuralNet_test
+    86	15:26	vi NeuralNet.sv
+    87	15:27	vi Pooling_test.sv
+    88	15:33	run_sim FCNeuron
+    89	15:35	vi FCNeuron_test.sv
+    90	15:39	run_Top
+    91	15:40	vi run_Top
+    92	15:40	xmsim -gui NeuralNet_test -LOGFILE Top.txt &
+    93	15:46	LS
+    94	15:46	ls
+    95	15:46	vi Weights_test.sv
+    96	15:49	vi FCNeuron.sv
+    97	15:50	vi Weights.sv
+    98	15:57	:set nu
+    99	16:01	vi NeuralNet_test.sv
+   100	8:09	su

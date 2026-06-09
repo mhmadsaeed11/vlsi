@@ -1,0 +1,10 @@
+Command Line: /eda/synopsys/2020-21/RHELx86/VERDI_2020.12/platform/LINUXAMD64/bin/Novas -i -simflow -simBin ./simv -simOpt  
+uname(Linux vlsi-ria68 3.10.0-1160.62.1.el7.x86_64 #1 SMP Wed Mar 23 09:04:02 UTC 2022 x86_64)
+[MessageBox] The KDB has been updated by other processes. Reload the KDB to update it; otherwise, you may get unexpected results.
+type= DS_SCOPE element= 1 field= 1
+VERILOG NeuralNet_tb_top
+VERILOG dut
+-----
+second field= DebussyLib
+third field= NeuralNet
+au time 194.923111 7.249651 1.786417 delta 263495680 263495680 total 745115648 745115648

@@ -1,0 +1,16 @@
+#!/bin/csh -v
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work CNeuron.sv            >>& .run_sim.out
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work FCNeuron.sv           >>& .run_sim.out
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work Pooling.sv            >>& .run_sim.out
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work Weights.sv            >>& .run_sim.out
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNetCont.sv      >>& .run_sim.out
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNet.sv         	>>& .run_sim.out
+xmvlog -sv -nowarn DLCPTH -nocopyright -work work NeuralNet_test.sv     >>& .run_sim.out
+xmelab -access +rwc NeuralNet_test                                      >>& .run_sim.out
+
+
+
+
+
+xmsim -gui NeuralNet_test
+
